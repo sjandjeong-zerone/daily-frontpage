@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-06",
-  "dateLabel": "2026년 12월 6일(일요일)",
-  "generatedAt": "2026-12-06T07:15:00+09:00",
+  "date": "2026-12-07",
+  "dateLabel": "2026년 12월 7일(월요일)",
+  "generatedAt": "2026-12-07T07:15:00+09:00",
   "ticker": [
     { "name": "KOSPI", "value": "5,241.55", "change": "▼5.01%", "dir": "down" },
     { "name": "KOSDAQ", "value": "711.39", "change": "▼5.92%", "dir": "down" },
@@ -12,62 +12,61 @@
   ],
   "keywords": [
     {
-      "label": "① 오픈AI 매출 목표 미달 — 'AI 프리미엄의 재평가'가 코스피 5% 급락을 촉발",
-      "desc": "WSJ가 '오픈AI 4분기 연환산 매출이 약 500억 달러로 두 달째 정체, 내부 목표 대비 약 20% 밑돈다'고 보도하면서 AI 설비투자 회수 논쟁이 재점화됐다. GPT-6.2 반응 약세·기업용 앤트로픽 경쟁 심화가 배경. 코스피(-5.01%)·코스닥(-5.92%) 양 시장 매도 사이드카가 동시 발동(11/20 이후 처음)했다."
+      "label": "① 오픈AI 매출 목표 미달 — 'AI 수익성 논쟁'이 코스피 5% 급락을 촉발",
+      "desc": "WSJ·블룸버그가 '오픈AI 11월 연환산 매출 약 500억 달러로 두 달째 정체, 내부 4분기 목표 대비 약 20% 하회'라고 보도하며 AI 설비투자 회수 논쟁이 재점화됐다. GPT-6.2 초기 반응 부진이 배경. 코스피(-5.01%)·코스닥(-5.92%) 양 시장 매도 사이드카가 동시 발동하며 7거래일 연속 상승분을 반납했다."
     },
     {
-      "label": "② 12월 FOMC(12/8~9) '인상' 우세 — 고용 -6,000명에도 인상 확률 95~98%",
-      "desc": "금리선물시장이 25bp 인상(목표범위 3.75~4.00% → 4.00~4.25%)을 95~98% 반영하고, 로이터 설문 경제학자 93명 전원이 인상을 전망했다. 11월 비농업 고용 -6,000명(예상 +9만) 쇼크에도 물가 고착·소비 견조가 인상을 지지하는 조합. 블룸버그 설문은 내년 3월 추가 인상까지 시사, 관심은 인상 여부보다 점도표(SEP)."
+      "label": "② 12월 FOMC(12/8~9) '인상' 우세 vs 트럼프 '대폭 인하' 압박",
+      "desc": "금리선물시장이 25bp 인상(목표범위 3.75~4.00%)을 압도적으로 반영하는 가운데, 트럼프 대통령은 12/6 \"미국 금리가 너무 높은 것은 연준 잘못\"이라며 대폭 인하를 재차 압박했다. 11월 비농업 고용 -6,000명(감소)에도 물가 고착이 인상을 지지하는 조합. 관심은 인상 여부보다 점도표(SEP)와 2027년 인상 경로."
     },
     {
-      "label": "③ 엔비디아 -7.8%·필라델피아 반도체 -6.4% — 10-Q 지연·내부통제 취약, 젠슨 황 상원 청문회 여파",
-      "desc": "엔비디아가 10-Q 제출 지연 가능성(Semafor)과 재무보고 내부통제 중대 취약점 인정으로 7.8% 급락($138.81)했고, 오라클 -9.44%·브로드컴·AMD·마이크론 등 AI 인프라주가 동반 하락했다. 젠슨 황 CEO의 상원 청문회와 중국 반도체 유출 의혹이 겹치며 위험 요인이 '수요'에서 '지배구조·컴플라이언스'로 이동."
+      "label": "③ 삼성전자 주간 -16.1%·SK하이닉스 -20.2% — 반도체가 이번 급락의 진앙",
+      "desc": "12/4 삼성전자 -6.35%(18만8,700원), SK하이닉스 -10.44%(113만2,000원)로 주간 낙폭이 각각 -16.1%·-20.2%에 달했다. 엔비디아 -7.81%가 뉴욕 증시를 짓눌렀고 브로드컴·마이크로소프트도 동반 하락. AI 공급망 주도주가 하락의 핵심으로, 저가 매수 유인은 크지만 금리 인상이 단행되면 반등 지속성이 제한될 수 있다."
     },
     {
-      "label": "④ 원/달러 1,320원대 5거래일 연속 고착 — 제니엘 원가 가정의 민감도 변수",
-      "desc": "주간 원/달러가 1,319.85원(-1.13%)으로 원화 강세 흐름이나 1,320원대에 5거래일 연속 머물고 있다. 인력 아웃소싱 원가와 AI tool 구독료·GPU·GPUaaS 등 달러 결제 비용이 동시에 올라가는 구간으로, 12/9 세부사업계획 보고 전 원가 가정에 환율 1,320원 기준 민감도를 넣어둘 필요가 있다."
+      "label": "④ 원/달러 1,319.85원(주간 -1.13%) — 위험회피(금↑)와 원화 강세가 동시 출현",
+      "desc": "원화 강세(원/달러 -1.13%)와 금 가격 상승(+3.55%)이 함께 나타난 조합이다. 외국인이 코스피 1조원대 순매도로 돌아선 가운데 원화가 오른 것은 가격보다 이벤트(오픈AI 보도·FOMC)에 수급이 반응한 것으로 보이나 인과를 단정하지는 않는다. 12/9 세부사업계획 보고 앞두고 환율 1,320원 기준 원가 민감도 점검이 필요한 구간."
     }
   ],
   "morning": {
-    "date": "2026-12-06",
-    "headline": "코스피 -5.01% 급락 '5,241.55'·양 시장 매도 사이드카 — 오픈AI 매출 목표 미달에 AI 밸류체인 동반 급락, 12월 FOMC '인상' 우세(확률 95~98%)",
-    "weather": "☁️ 서울 9°C · 습도 88% · 바람 10km/h · 체감 7°C — 비가 흩날리는 12월 초 치고는 꽤 포근한 일요일 아침입니다. 어제(12/5) 내린 비가 이어질 수 있으니 외출 시 우산을 챙기시는 게 좋겠습니다.",
-    "schedule": "📅 일요일 — 오늘 일정 없음(휴일). 국내외 증시 휴장. 내일(12/7)부터 '평가 주간'이 시작됩니다: 12/7 Z-P4 2026년도 평가계획 공지(그룹웨어·월요조회), 12/9 Z-P3 2027 세부사업계획 팀별 보고 D-3. 오늘은 평가계획 공지문과 평가 프레임을 손보기 좋은 날입니다.",
+    "date": "2026-12-07",
+    "headline": "코스피 5,241.55(-5.01%) 급락 후 첫 거래일 — 오픈AI 매출 목표 미달이 촉발한 'AI 수익성 논쟁' 지속, 12/8~9 FOMC '인상' 우세 속 트럼프 인하 압박",
+    "weather": "☁️ 서울 10°C(체감 8°C) · 습도 81% · 바람 14km/h — 흐리고 약한 이슬비가 내리는 월요일 아침입니다. 우산을 챙기시고 출근길 체감 온도가 낮으니 따뜻하게 입으세요.",
+    "schedule": "📅 월요일 — 등록된 일정 없음. 콕핏 기준 오늘 처리할 일 2건: ① [Z-P4] 2026년도 평가계획 공지(그룹웨어·월요조회) 및 유관부서 평가데이터 요청·취합, 12/10 다면평가 착수 ② [Z-P13] 중장기 업무(홍보) 공장방문 사진 요청, 12/9 CI 가이드라인 디자인 착수. 오늘은 평가계획 공지가 평가 일정 전체의 기준일이 되는 날입니다.",
     "domestic": {
       "kospi": { "value": "5,241.55", "change": "▼ -5.01% (-276.72p)", "changeRate": "-5.01%", "rate": "-5.01%" },
       "kosdaq": { "value": "711.39", "change": "▼ -5.92% (-44.74p)", "changeRate": "-5.92%", "rate": "-5.92%" },
       "supply": {
-        "foreign": "외국인 약 9,264억원 순매도 (6거래일 만에 매도 전환)",
-        "institution": "기관 +4,633억원 순매수 / 기타법인 +9,387억원 순매수",
-        "individual": "개인 -4,442억원 순매도 (양 시장 매도 사이드카 발동)",
-        "usdkrw": "1,319.85원 (주간, -1.13% 원화 강세 / 12/4 주간거래 마감 1,322.7원)",
-        "change": "주간 원화 강세 — 원/달러 1,320원대 5거래일 연속 고착 국면"
+        "foreign": "외국인 코스피 1조원대 순매도 (금요일 약 1조79억원 매도, 6거래일 만에 매도 전환)",
+        "institution": "기관 순매수 (금요일 약 4,706억원 매수)",
+        "individual": "개인 순매도 (양 시장 매도 사이드카 발동)",
+        "usdkrw": "1,319.85원 (주간, -1.13% 원화 강세 / 12/4 주간거래 마감 기준)",
+        "change": "주간 원화 강세 — 위험회피(금↑)와 원화 강세가 동시 출현한 한 주"
       },
-      "comment": "금요일(12/4) 코스피는 장 초반 5,619.51(+1.83%)로 출발해 10:59 5,682.55(+2.98%, 한 달 만의 5,600선)까지 올랐으나 11:43 하락 전환, 오픈AI 매출 목표 미달 보도에 양 시장 매도 사이드카가 동시 발동(14:43, 11/20 이후 처음)하며 5,241.55(-5.01%)로 마감했다. 고저 갭은 455.68포인트. 수급은 외국인 -9,264억·개인 -4,442억 원 순매도, 기관 +4,633억·기타법인 +9,387억 원 순매수. 삼성전자 188,800원(-6.07%)·현대차 269,500원·삼성SDI 451,000원 등 대형주가 낙폭을 주도했다. 6거래일 연속 상승(+17.47%)을 하루 만에 마감한 것으로 과열 해소 성격이 짙다. 주말 휴장, 다음 거래일은 12/7(월)."
+      "comment": "금요일(12/4) 코스피는 장중 상승 출발 후 오후 2시 43분경 코스피·코스닥 매도 사이드카가 동시 발동(7거래일 연속 상승분 반납)하며 5,241.55(-5.01%)로 마감했다. 외국인이 코스피 1조원대 순매도로 돌아섰고, 삼성전자 -6.35%(18만8,700원)·SK하이닉스 -10.44%(113만2,000원) 등 AI·반도체 대형주가 낙폭을 주도했다. 주간 낙폭은 삼성전자 -16.1%·SK하이닉스 -20.2%. 상승 종목은 하나금융지주 +1.72%, 삼성바이오로직스 +0.46%에 그쳤다. 월요일(12/7) 재개장 — 오픈AI발 AI 수익성 논쟁과 12/8~9 FOMC를 앞두고 변동성 장세가 이어질 전망이다."
     },
     "overseas": {
       "dow": { "value": "50,760.79", "change": "▼ -0.77% (-396.08p)", "changeRate": "-0.77%" },
       "sp500": { "value": "7,297.07", "change": "▼ -1.47% (-108.91p)", "changeRate": "-1.47%" },
       "nasdaq": { "value": "24,186.78", "change": "▼ -2.37% (-586.24p)", "changeRate": "-2.37%" },
-      "oil": { "note": "WTI $83.15(-1.43%) · 미 10년물 5.02%(5.08%→하락) · 금 $3,783.30(+0.33%) · VIX 21.67(+17.4%, 20선 상회)" },
-      "keyStocks": "금요일(12/4) 뉴욕 3대 지수는 AI 우려에 일제히 하락, 주간 상승분을 반납했다. S&P 500 7,297.07(-1.47%)·나스닥 24,186.78(-2.37%)·다우 50,760.79(-0.77%). 엔비디아 -7.8%($138.81)가 시장을 짓누르며 필라델피아 반도체지수 -6.4%, 오라클 -9.44% 등 AI 인프라 전반이 매도세에 휩싸였다. 11월 비농업 고용은 -6,000명(예상 +9만)으로 대폭 하회했지만 지수는 AI 우려가 더 크게 작용했다. VIX 21.67(+17.4%)로 20선을 상회하며 불안 구간에 진입했다. 10년물 5.02%, WTI $83.15(-1.43%), 금 $3,783.30(+0.33%)."
+      "oil": { "note": "러셀2000 2,772.91(-0.21%) · 금 $3,784.24(+3.55%) · 원/달러 1,319.85원(-1.13%) · 美 고용 -6,000명" },
+      "keyStocks": "금요일(12/4) 뉴욕 3대 지수는 AI 우려에 일제히 하락하며 주간 보합(S&P -0.01%, 나스닥 +0.24%, 다우 -0.03%)으로 한 주를 마쳤다. 엔비디아 -7.81%가 지수 하락분(-108.9p) 중 -33.0p를 차지하며 시장을 짓눌렀고, 브로드컴·마이크로소프트도 하락. 일라이릴리 +2.38%는 방어적 움직임이었다. 11월 비농업 고용 -6,000명(감소) 쇼크에도 지수는 AI 수익성 우려가 더 크게 작용했다. S&P 500은 10/6 사상최고 7,818.93 대비 -6.7%."
     },
-    "topNews": "코스피 -5.01% 급락 '5,241.55'·양 시장 매도 사이드카 — 오픈AI 매출 목표 미달에 AI 밸류체인 동반 급락, 12월 FOMC '인상' 우세(확률 95~98%)",
+    "topNews": "코스피 5,241.55(-5.01%) 급락 후 첫 거래일 — 오픈AI 매출 목표 미달이 촉발한 'AI 수익성 논쟁' 지속, 12/8~9 FOMC '인상' 우세 속 트럼프 인하 압박",
     "otherNews": [
-      "오픈AI 매출 정체 보도 → 글로벌 AI 밸류체인 동반 급락 — 연환산 약 500억 달러로 두 달째 제자리, 4분기 내부 목표 대비 약 20% 하회",
-      "트럼프 \"미국에 공장 안 지으면 최대 300% 관세\" — 한국·중국·일본을 콕 집어 거론, 연준에 금리 인하 압박도",
-      "12월 FOMC(12/8~9) '인상' 우세 — 금리선물 25bp 인상 확률 95~98%, 로이터 설문 경제학자 93명 전원 인상 전망",
-      "OECD 세계경제전망(12/4) — 세계 성장률 올해 3.2%·내년 3.3%, 한국 올해 3.8%·내년 3.1%(전망 상향)",
-      "한국은행 잠재성장률 재추정 — 반도체 수출·설비투자 호조로 2026~2028년 2.4% 내외 소폭 반등",
-      "11월 수출 월간 역대 최대(12/1 발표) — 반도체가 견인, OECD 성장률 상향과 같은 방향",
-      "인도 기준금리 0.5%p 인상(12/4) — 신흥국 긴축 흐름 병행",
-      "국내 정치 — 여야 모두 대법원장 탄핵 추진·조작기소 특검법 공방, 정책 불확실성이 지수 변동성 확대"
+      "(WSJ·블룸버그·가디언) 오픈AI 11월 연환산 매출 약 500억 달러로 두 달째 정체, 내부 4분기 목표 대비 약 20% 미달. GPT-6.2 초기 반응 부진이 배경, IPO·자금조달 논의에 부담",
+      "(美 고용) 11월 비농업 고용 -6,000명(감소). 12/8~9 FOMC에서 25bp 인상(3.75~4.00%) 전망 우세",
+      "(MBC) 트럼프 대통령 12/6 \"미국 금리가 너무 높은 것은 연준 잘못, 대폭 인하 필요\" 재차 압박",
+      "(JTBC) 뉴욕 AI주 투매로 앤트로픽 관련주 8%대 하락, 나스닥 7거래일 연속 약세 흐름",
+      "(국내 정치) 민주당-사법부 갈등 격화. 법원장들 탄핵 반대 성명, 민주당 12/9 의총에서 탄핵안 보고 후 일정 확정",
+      "(동아) 강금실 국정원장 후보자 \"국보법 폐지는 안보지형상 현명한 선택 아냐\"",
+      "(환율) 원/달러 주간 -1.13%, 1,319.85원. 외국인 매도 전환 구간에서 원화 강세 나타난 한 주"
     ],
     "email": {
       "google": "",
-      "note": "🟢 오늘 모닝브리핑 주요 뉴스는 코스피 -5.01% 급락·오픈AI 매출 목표 미달·12월 FOMC 인상 우세. 📧 이번 수집에서 Gmail 데이터가 비어 있어 별도 메일 요약 항목 없음."
+      "note": "🟢 오늘 모닝브리핑 주요 뉴스는 코스피 -5.01% 급락·오픈AI 매출 목표 미달·12월 FOMC 인상 우세·트럼프 금리 인하 압박. 📧 이번 수집에서 Gmail 데이터가 비어 있어 별도 메일 요약 항목 없음."
     },
-    "insight": "💡 형, 일요일 아침입니다. 어제 코스피가 하루에 5% 빠졌지만, 이건 한국 펀더멘털이 하루 만에 5% 나빠진 게 아니라 'AI 프리미엄의 재평가'입니다. 외국인 순매도 1조 원 중 83%가 전기·전자에 몰렸고, 6거래일 +17.47% 뒤의 -5%는 방향 전환보다 과열 해소에 가깝습니다. 선물에서는 외국인이 1조5,640억 원 순매수·기관이 1조7,470억 원 순매도 — 현물은 팔면서 하락에는 베팅하지 않은 포지션입니다. **다음 주에 볼 것은 하나, 외국인 현물이 2~3일 연속 매도로 이어지는지입니다.**\n\n12월 FOMC(12/8~9)는 '금리를 올리는데 시장이 반기는' 이상한 구간입니다. 고용 -6,000명에 인상 확률 96%, 소비심리는 10개월 최고 — 물가 고착 + 고용 둔화 + 소비 견조라는 연준이 가장 다루기 어려운 조합입니다. **인상 자체보다 점도표(SEP)가 내년 인상을 2회 이상으로 찍는지가 변수**이고, 그 경우 12월 중순 이후 반등 탄력이 제한될 수 있습니다.\n\n환율 1,320원대 고착은 제니엘의 원가 문제입니다. 2027 세부사업계획의 원가 가정에 환율 1,320원 기준 민감도를 한 줄이라도 넣어두세요. AI tool 구독료(AX TF)와 GPU·GPUaaS 비용은 달러 결제 비중이 높아 '왜 예산이 늘었나' 질문에 근거가 생깁니다.\n\n오늘은 시장이 닫힌 일요일 — 내일(12/7) 평가계획 공지문과 월요조회 발표 자료를 오늘 끝내두는 게 가장 값이 큽니다. 이어 12/9 보고용 팀별 템플릿(목표-과제-KPI-원가가정 4칸)도 오늘 배포해두면 화요일이 리뷰가 아니라 취합으로 바뀝니다. **정리할 것 하나 — E-P2(법인 등기사항 정리)가 10/26 이후 세 달째 0%입니다.** 대표이사 임기만료·회사명 변경은 미루면 과태료로 돌아오는 유형이라, 12월 안에 착수 여부만이라도 결정하시길 권합니다."
+    "insight": "💡 형, 월요일 아침입니다. 금요일 코스피가 하루에 5% 빠졌지만, 이번 충격의 성격은 'AI 수요 붕괴'가 아니라 'AI 수익화 속도 검증'입니다. 오픈AI 매출이 500억 달러에서 두 달째 멈췄다는 건 모델 성능 발표만으로 매출이 따라오지 않는다는 신호고, 그래서 시장은 엔비디아 같은 공급망부터 먼저 팔았습니다. 제니엘 관점에서는 오히려 유리합니다 — 우리가 파는 게 'AI 도입'이 아니라 '고객사 500곳의 실제 업무에 붙는 AI'라면, 지금 시장이 요구하는 증거와 우리가 준비한 증거가 같아지니까요.\n\n이번 주의 핵심 변수는 12/8~9 FOMC입니다. 고용 -6,000명에 인상 확률이 여전히 높고, 트럼프는 인하를 압박하는 이상한 구간입니다. 인상 자체보다 점도표(SEP)가 2027년 인상 경로를 어떻게 찍는지가 더 중요하고, 그 경우 반등 탄력이 제한될 수 있습니다.\n\n**오늘의 실질 우선순위는 두 개입니다.** 오전에 평가계획 공지를 끝내고(오늘 하루가 평가 일정 전체의 기준일이 됩니다), 오후에 2027 세부사업계획 12/9 보고 초안을 팀 단위로 확정하는 것. 밀린 항목(조직개편 11/30, 정보통신망법 11/20)은 이번 주 안에 '종료' 또는 '일정 재설정' 둘 중 하나로 반드시 정리하세요. 12/9 보고에는 AI 투자 항목에 하방 시나리오 한 단락을 붙여 가는 편이 안전합니다.\n\n시장 쪽은 오늘 시초가보다 외국인 현물 수급과 코스피200 선물 포지션을 보는 편이 낫습니다. 삼성전자 -16%·SK하이닉스 -20%가 빠진 뒤라 저가 매수 유인은 크지만, 금리 인상이 실제 단행되면 반등 지속성은 제한될 수 있습니다."
   },
   "sections": {
     "kor": {
@@ -80,22 +79,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "오픈AI 성장 흔들… 코스피 5200선 추락", "url": "https://www.mk.co.kr/news/stock/12226831", "eng": "OpenAI growth falters, KOSPI slides toward the 5,200 level", "body": "오픈AI의 매출 성장세가 정체됐다는 WSJ 보도에 국내 증시가 급락했다. 코스피는 5.01% 떨어진 5,241.55로 마감했고, AI 데이터센터·반도체 관련주가 큰 하락세를 보였다." },
-                { "headline": "GTX 6개 노선 구축·지하철 연장… 수도권 30분 출퇴근권 넓어진다", "url": "https://www.mk.co.kr/", "eng": "Six new GTX lines and subway extensions widen Seoul's 30-minute commute zone", "body": "정부가 GTX 6개 노선 구축과 지하철 연장을 추진하면서 수도권 광역철도망이 대폭 확충된다. 출퇴근 시간 단축으로 수도권 주거·고용 지형의 재편이 기대된다." }
+                { "headline": "오픈AI 성장 흔들 … 코스피 5200선 추락", "url": "https://www.mk.co.kr/news/it/12226451", "eng": "OpenAI growth falters, KOSPI slides toward the 5,200 level", "body": "오픈AI의 매출 성장세에 제동이 걸렸다는 소식에 코스피가 5% 넘게 급락하며 7거래일 만에 연속 상승세를 멈췄다. AI 데이터센터·반도체 관련주가 큰 하락세를 보였다." },
+                { "headline": "\"제가 오전에 꿈을 꿨던건가요\"… 코스피, 오픈AI발 충격에 5.01% 하락", "url": "https://www.mk.co.kr/news/stock/12226247", "eng": "KOSPI dives 5.01% on OpenAI shock as intraday gains reverse", "body": "장 초반 상승하던 코스피가 오픈AI 매출 둔화 보도에 급락하며 전 거래일보다 276.72포인트(5.01%) 내린 5,241.55에 마감했다. SK스퀘어 등 외국인 매도 전환 종목이 큰 낙폭을 보였다." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "\"AI가 가상화폐 암호체계 위협\"… 비트코인 급락", "url": "https://www.mk.co.kr/", "eng": "AI seen threatening crypto encryption, sending bitcoin tumbling", "body": "미국 정부와 빅테크가 양자컴퓨팅·AI가 암호체계를 위협할 수 있다고 경고하면서 비트코인이 급락했다. AI·양자 보안 우려가 가상자산 전반의 투매로 이어졌다." },
-                { "headline": "\"밤잠 설치던 서학개미 희소식\"… 한국서도 美증시 낮 11시 매매 가능", "url": "https://www.mk.co.kr/news/stock/12226831", "eng": "Korean investors can trade US stocks at midday as 23-hour trading begins", "body": "나스닥과 NYSE 아카가 6일부터 야간거래를 도입해 미국 주식시장 거래 시간이 하루 23시간으로 늘어난다. 한국 투자자도 밤잠을 설치지 않고 낮 시간대에 미국 주식을 매매할 수 있게 됐다." }
+                { "headline": "\"산타랠리냐, 또다시 급락이냐\"… 12월 증시 좌우할 3대 변수", "url": "https://www.mk.co.kr/news/stock/12223560", "eng": "Three variables that will decide whether December delivers a Santa rally or another rout", "body": "12월 증시를 좌우할 3대 변수로 FOMC 금리 결정, 오픈AI발 AI 수익성 논쟁, 국내 정치 불확실성이 꼽혔다. 증권사별 코스피 등락 범위 전망은 4,300~6,200으로 제시됐다." },
+                { "headline": "[단독] \"1년 만에 136억, 100% 먹었습니다\"… 신한증권 '행운의 투자' 뭐길래", "url": "https://www.mk.co.kr/news/stock/12225744", "eng": "Shinhan Securities' 'lucky investment' turns 13.6bn won in a year", "body": "신한증권이 1년 만에 100% 수익률(136억 원)을 기록한 투자 사례가 주목받고 있다. 변동성 장세 속에서도 수익을 낸 운용 전략의 내용이 관심을 모으고 있다." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "[단독] 벼랑 몰린 석화산단… 위기특별지역 추진", "url": "https://www.mk.co.kr/", "eng": "Petrochemical complex pushed to the brink, designated a special crisis zone", "body": "정부가 경영난에 직면한 석유화학 산업단지를 위기특별지역으로 지정하는 방안을 추진한다. 공급과잉과 중국발 경쟁 심화로 가동률이 떨어진 석화업계에 대한 지원책이 검토되고 있다." },
-                { "headline": "12월인데 주말에 장대비 온다… 최대 120mm 폭우에 강풍까지 [날씨]", "url": "https://www.mk.co.kr/news/society/12226090", "eng": "Unseasonal December heavy rain expected, with up to 120mm and strong winds", "body": "5~6일 전국이 흐리고 비가 내리겠으며 최대 120mm의 폭우와 강풍이 예보됐다. 12월 초 치고는 이례적으로 많은 양의 비가 내릴 것으로 보인다." }
+                { "headline": "부산 외국인 관광객 첫 400만 시대… 1조 넘게 썼다", "url": "https://www.mk.co.kr/news/society/12227228", "eng": "Busan enters its first 4-million foreign-tourist era, spending over 1trn won", "body": "올해 들어 10월까지 부산을 찾은 외국인 관광객이 444만 명을 넘어서며 사상 처음 '400만 명 시대'를 열었다. 외래 관광객의 부산 내 지출도 1조 원을 넘어섰다." },
+                { "headline": "\"달러 환전해둘까\" 2년 만에 가장 싸다… 내년 전망 '보나마나'라는데", "url": "https://www.mk.co.kr/news/economy/12225738", "eng": "Dollar cheapest in two years, but next-year forecasts remain split", "body": "원/달러 환율이 2년 만에 가장 낮은 수준까지 내려오며 달러 환전 수요가 커지고 있다. 다만 내년 환율 전망은 1,200원대에서 1,400원대까지 엇갈리고 있다." }
               ]
             }
           ]
@@ -107,22 +106,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "흐름 좋던 코스피, 오픈AI발 삭풍에 '5% 급락' 반전", "url": "https://www.khan.co.kr/", "eng": "KOSPI reverses to a 5% plunge on OpenAI-driven chills", "body": "단기 급등 피로에 오픈AI 매출 둔화 소식이 보태지면서 코스피가 5% 넘게 급락했다. 장 초반 상승분을 모두 반납하고 양 시장 매도 사이드카가 발동했다." },
-                { "headline": "미 11월 일자리 6천개 감소… 예상 크게 밑돌아", "url": "https://www.khan.co.kr/newest/articles", "eng": "US economy unexpectedly shed 6,000 jobs in November, far below forecasts", "body": "미 노동부는 11월 비농업 일자리가 전월 대비 6천개 감소했다고 발표했다. 8만6천개 증가를 예상한 전문가 전망을 크게 밑도는 수치로, 실업률은 4.0%를 기록했다." }
+                { "headline": "[2026년 12월 7일 날씨] 오늘 대설, 눈 대신 전국에 겨울비… 기온은 '포근'", "url": "https://www.khan.co.kr/article/202612062048015", "eng": "Winter rain instead of heavy snow across Korea, mild temperatures", "body": "12월 7일 전국이 대설 대신 겨울비가 내리는 날씨를 보이겠다. 기온은 평년보다 포근한 수준을 유지하겠으나, 곳에 따라 이슬비와 약한 강수가 이어질 전망이다." },
+                { "headline": "흐름 좋던 코스피, 오픈AI발 삭풍에 '5% 급락' 반전", "url": "https://www.khan.co.kr/", "eng": "KOSPI reverses to a 5% plunge on OpenAI-driven chills", "body": "단기 급등 피로에 오픈AI 매출 둔화 소식이 보태지면서 코스피가 5% 넘게 급락했다. 장 초반 상승분을 모두 반납하고 양 시장 매도 사이드카가 발동했다." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "러시아 핵연구센터 생산시설 폭발… 5명 사망", "url": "https://www.khan.co.kr/newest/articles", "eng": "Explosion at Russian nuclear research center kills five", "body": "러시아 연방 핵연구센터(RFNC-VNIIEF) 산하 생산시설에서 폭발 사고가 발생해 5명이 사망했다. 재래식 탄약 제조 시설에서 화약이 폭발한 것으로 전해졌으며 비정상적 방사능 수치는 감지되지 않았다." },
-                { "headline": "대구·경북 최대 103mm 폭우에 캠핑카 고립·침수 피해", "url": "https://www.khan.co.kr/national/incident/articles", "eng": "Heavy rain of up to 103mm strands campers in Daegu-Gyeongbuk region", "body": "대구·경북에 이틀째 폭우가 이어지며 청도의 한 캠핑장에서 캠핑카 3대가 불어난 강물에 고립됐다가 시민 3명이 구조됐다. 경주에는 누적 103.5mm의 비가 내려 침수 피해 신고가 잇따랐다." }
+                { "headline": "일상이 무너진 자리에 쓰레기가 쌓였다… 청년 여성 덮친 '고립의 방'", "url": "https://www.khan.co.kr/article/202612070600101", "eng": "The isolated room of a young woman buried under waste as daily life collapsed", "body": "경기 안산의 한 주거지에서 일상이 무너진 청년 여성이 쓰레기로 가득 찬 방에 고립된 채 발견됐다. 고립·은둔 청년 문제를 되짚는 사회 기획 보도다." },
+                { "headline": "미 11월 일자리 6천 개 감소… 예상 크게 밑돌아", "url": "https://www.khan.co.kr/newest/articles", "eng": "US economy unexpectedly shed 6,000 jobs in November, far below forecasts", "body": "미 노동부는 11월 비농업 일자리가 전월 대비 6천 개 감소했다고 발표했다. 전문가 전망을 크게 밑도는 수치로, 12월 FOMC를 앞둔 연준의 고민을 더하고 있다." }
               ]
             },
             {
               "label": "3면",
               "articles": [
                 { "headline": "전국법원장회의 \"사법 독립 침해 심각한 우려\"… 대법원장 탄핵 시도 반대", "url": "https://www.khan.co.kr/", "eng": "Nationwide judges' conference opposes Supreme Court chief's impeachment", "body": "전국법원장회의가 대법원장 탄핵 시도에 대해 사법 독립 침해에 심각한 우려를 표명하며 반대 입장을 밝혔다. 여야의 정치적 탄핵 추진을 두고 사법부 내 반발이 확산되고 있다." },
-                { "headline": "거제 캠핑장서 SUV가 어린이 3명 덮쳐… 6세 여아 숨져", "url": "https://www.khan.co.kr/article/202612051234001", "eng": "SUV strikes three children at Geoje campsite, killing a 6-year-old girl", "body": "경남 거제의 한 캠핑장 내부 도로에서 SUV가 어린이 3명을 들이받아 6세 여아가 숨지고 2명이 다쳤다. 운전자는 음주·마약 검사에서 모두 음성 반응이 나온 것으로 조사됐다." }
+                { "headline": "민주당 12월 9일 의총… 탄핵안 보고 후 일정 확정", "url": "https://www.khan.co.kr/", "eng": "Democratic Party to report impeachment plans at Dec. 9 general meeting", "body": "민주당이 12월 9일 의원총회에서 탄핵안 관련 보고를 진행하고 이후 추진 일정을 확정할 방침이다. 사법부와의 갈등이 정국 핵심 쟁점으로 떠오르고 있다." }
               ]
             }
           ]
@@ -134,22 +133,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "'디지털 금'이 녹는다… 비트코인, AI 보안 공포에 급락", "url": "https://www.donga.com/", "eng": "'Digital gold' melts as bitcoin plunges on AI-security fears", "body": "가상자산을 '디지털 금'에 비유했던 기대가 흔들리며 비트코인이 급락했다. 미국 정부와 빅테크의 암호체계 위협 경고가 AI·양자 보안 공포를 점화하며 가상자산 전반 투매로 이어졌다." },
-                { "headline": "오픈AI 4분기 실적 예상치 크게 밑돌아… AI 투자심리 또 위축", "url": "https://www.donga.com/news", "eng": "OpenAI Q4 results trail forecasts, damping AI sentiment again", "body": "오픈AI의 4분기 매출이 내부 목표를 약 20% 밑돌았다는 보도에 글로벌 AI 생태계에 대한 투자심리가 다시 위축됐다. 국내외 반도체·데이터센터 관련주가 동반 하락했다." }
+                { "headline": "트럼프 \"美에 공장 안 지으면 300% 관세\" 한중일 거론 으름장", "url": "https://www.donga.com/news/Politics/article/all/20261207/135152461/2", "eng": "Trump threatens 300% tariffs, citing South Korea, China and Japan", "body": "도널드 트럼프 미국 대통령이 한국과 중국, 일본 등을 거론하며 미국에 공장을 짓지 않으면 최대 300%의 관세를 물리겠다고 경고했다." },
+                { "headline": "AI發 칩플레이션에 컴퓨터 값 1년 새 25% 치솟아", "url": "https://www.donga.com/news", "eng": "Chipflation driven by AI pushes computer prices up 25% in a year", "body": "AI 수요 급증에 따른 반도체 공급 부족으로 컴퓨터·전자기기 가격이 1년 새 25% 가까이 치솟았다. '칩플레이션(chipflation)'이라는 신조어까지 등장했다." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "尹 '평양 무인기' 2심도 유죄, 징역 23년 선고", "url": "https://www.donga.com/news", "eng": "Ex-president Yoon gets 23 years in second trial over Pyongyang drone case", "body": "비상계엄 선포의 명분을 만들기 위해 북한 평양에 무인기 침투를 지시한 혐의로 기소된 윤석열 전 대통령이 항소심에서 징역 23년을 선고받았다. 1심의 30년형보다 감형됐지만 내란 목적 도발 유도 혐의가 다시 인정됐다." },
-                { "headline": "[사설] 슈퍼예산 하루 뒤 '추경'… 이러니 '재정중독' 말 듣는 것", "url": "https://www.donga.com/news", "eng": "Editorial: extra-budget talk after super-budget invites 'fiscal addiction' criticism", "body": "역대 최대 규모의 내년도 예산안이 국회를 통과한 지 하루 만에 여권에서 추경 편성론이 고개를 들었다. 재정 건전성 우려 속에 '재정중독'이라는 비판이 다시 나온다." }
+                { "headline": "트럼프 \"美 금리 높은 건 연준 때문… 대폭 인하해야\"", "url": "https://www.donga.com/news/Inter/article/all/20261207/135152871/1", "eng": "Trump blames the Fed for high rates, demands deep cuts", "body": "트럼프 대통령이 연준의 올해 마지막 기준금리 결정을 앞두고 \"미국 금리가 너무 높은 것은 연준 잘못\"이라며 대폭 인하를 촉구했다." },
+                { "headline": "이스라엘 아이젠코트, 정부 구성 선언… 네타냐후 실각 가시화", "url": "https://www.donga.com/news/Inter/article/all/20261207/135152809/1", "eng": "Israel's Eisenkot declares new government, Netanyahu's ouster looms", "body": "이스라엘 가디 아이젠코트 야샤르당 대표가 새 정부 구성에 성공했다고 발표했다. 이에 따라 베냐민 네타냐후 총리의 실각은 기정사실이 됐다." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "한준호 행안부 장관 후보자 '학력·성공신화' 거짓말 논란", "url": "https://www.donga.com/", "eng": "Nominee Han Jun-ho faces allegations over education and backstory claims", "body": "한준호 행정안전부 장관 후보자의 학력과 성공신화를 둘러싼 거짓말 논란이 일파만파 퍼지고 있다. 다음 주부터 시작되는 개각 인사청문회에서 학력 문제가 핵심 쟁점으로 떠오를 전망이다." },
-                { "headline": "전국 법원장 \"부당 탄핵 단호히 반대\"", "url": "https://www.donga.com/news", "eng": "Nationwide court chiefs firmly oppose impeachment", "body": "전국 법원장들이 대법원장 탄핵 추진에 대해 '부당한 탄핵'이라며 단호히 반대한다는 입장을 밝혔다. 사법부 수장에 대한 정치적 탄핵 시도를 두고 사법부 내 반발이 확대되고 있다." }
+                { "headline": "강금실 \"국보법 폐지, 안보지형상 현명한 선택 아냐\"", "url": "https://www.donga.com/news/Politics/article/all/20261207/135152183/2", "eng": "NIS director nominee Kang says abolishing National Security Act unwise", "body": "강금실 국가정보원장 후보자는 \"국가보안법을 폐지하는 것은 우리 안보 지형상 현명한 선택이 아니라고 생각한다\"고 밝혔다." },
+                { "headline": "트럼프 \"김정은 곧 만날 것… 中도 北 핵보유 반대\"", "url": "https://www.donga.com/news/Inter", "eng": "Trump signals he will meet Kim Jong-un soon", "body": "트럼프 대통령이 김정은 북한 국무위원장을 곧 만날 것이라고 밝히며, 중국도 북한의 핵보유에 반대한다고 주장했다." }
               ]
             }
           ]
@@ -161,22 +160,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "소원을 말해봐… AI지니 '피클' 돌풍", "url": "https://www.hankyung.com/", "eng": "AI genie 'Pickle' becomes a sensation", "body": "생성형 AI 서비스 '피클'이 소비자들의 소원과 고민을 들어주는 감성형 기능으로 빠르게 확산하며 돌풍을 일으키고 있다. AI 어시스턴트 시장의 새 경쟁 구도가 형성되고 있다." },
-                { "headline": "엔비디아 8% 급락… AI 수익성 우려에 뉴욕증시 급락", "url": "https://www.hankyung.com/article/202612050956i", "eng": "Nvidia slides 8% as AI profitability fears hit Wall Street", "body": "엔비디아가 10-Q 제출 지연 가능성과 AI 수익성 우려로 8% 가까이 급락하며 뉴욕증시 전체를 끌어내렸다. 브로드컴·AMD·마이크론 등 반도체주와 AI 인프라 관련주가 동반 하락했다." }
+                { "headline": "엔비디아 8% 급락… AI 수익성 우려에 뉴욕증시 급락", "url": "https://www.hankyung.com/article/202612050956i", "eng": "Nvidia slides 8% as AI profitability fears hit Wall Street", "body": "엔비디아가 재무보고 내부통제 취약점과 AI 수익성 우려로 8% 가까이 급락하며 뉴욕증시 전체를 끌어내렸다. 브로드컴·AMD·마이크론 등 반도체주가 동반 하락했다." },
+                { "headline": "오픈AI 매출 정체에 코스피 '5% 급락'… 반도체 직격탄", "url": "https://www.hankyung.com/article/202612050906i", "eng": "KOSPI plunges 5% as OpenAI revenue stalls, semis hit hardest", "body": "오픈AI 매출 정체 보도가 AI 투자심리를 위축시키며 코스피가 5% 급락했다. 삼성전자·SK하이닉스 등 반도체 대형주가 직격탄을 맞았다." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "\"고용 감소에도 12월 금리 올린다\"… 두 차례 추가 인상 가능성은 약화", "url": "https://www.hankyung.com/article/202612050906i", "eng": "Fed still seen hiking in December despite job losses; further hikes less likely", "body": "11월 비농업 고용이 예상 밖으로 6천명 감소했지만 연준의 12월 금리 인상 전망은 유지되고 있다. 다만 두 차례 추가 인상 가능성은 크게 약화됐다는 평가다." },
-                { "headline": "[주간증시전망] 6거래일 상승 뒤 폭락해 5200선… 美 FOMC에 '촉각'", "url": "https://www.hankyung.com/", "eng": "KOSPI plunges to 5,200 after six-day rally; all eyes on the FOMC", "body": "이번 주(12/7~11) 국내 증시는 미국의 12월 FOMC가 향방을 가를 주요 변수다. 25bp 인상에 그치면 안도하겠지만 추가 긴축 가능성이 커지면 하락 압력이 될 수 있다는 전망이다." }
+                { "headline": "\"고용 감소에도 12월 금리 올린다\"… 두 차례 추가 인상 가능성은 약화", "url": "https://www.hankyung.com/article/202612050906i", "eng": "Fed still seen hiking in December despite job losses; further hikes less likely", "body": "11월 비농업 고용이 예상 밖으로 6천 명 감소했지만 연준의 12월 금리 인상 전망은 유지되고 있다. 다만 두 차례 추가 인상 가능성은 크게 약화됐다는 평가다." },
+                { "headline": "[주간증시전망] 5200선 지켜질까… 美 FOMC에 '촉각'", "url": "https://www.hankyung.com/", "eng": "Will KOSPI hold 5,200? All eyes on the FOMC", "body": "이번 주(12/7~11) 국내 증시는 미국의 12월 FOMC가 향방을 가를 주요 변수다. 25bp 인상에 그치면 안도하겠지만 추가 긴축 가능성이 커지면 하락 압력이 될 수 있다." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "한은 4.1%부터 노무라 2.9%까지… 내년 성장 전망 엇갈려", "url": "https://www.hankyung.com/economy", "eng": "Korea's 2027 growth forecasts diverge widely, from 2.9% to 4.1%", "body": "한국은행이 내년 한국 경제성장률 전망을 4.1%로 높였지만 글로벌 투자은행들의 예상치는 2.9~4.2%로 크게 갈렸다. 반도체 호황이 소비 회복으로 이어질지를 두고 견해가 엇갈리고 있다." },
-                { "headline": "AMRO, 올해 한국 경제성장률 3.3%로 상향… 내년 2.7%", "url": "https://www.hankyung.com/economy", "eng": "AMRO lifts Korea's 2026 growth forecast to 3.3%, sees 2.7% next year", "body": "아세안+3 거시경제조사기구(AMRO)가 올해 한국 경제성장률 전망을 3.3%로 상향 조정했다. 내년 성장률은 2.7%로 제시하며 물가 상승률도 소폭 조정했다." }
+                { "headline": "한은 4.1%부터 노무라 2.9%까지… 내년 성장 전망 엇갈려", "url": "https://www.hankyung.com/economy", "eng": "Korea's 2027 growth forecasts diverge, from 2.9% to 4.1%", "body": "한국은행이 내년 한국 경제성장률 전망을 4.1%로 높였지만 글로벌 투자은행들의 예상치는 2.9~4.2%로 크게 갈렸다. 반도체 호황이 소비 회복으로 이어질지를 두고 견해가 엇갈리고 있다." },
+                { "headline": "AMRO, 올해 한국 경제성장률 3.3%로 상향… 내년 2.7%", "url": "https://www.hankyung.com/economy", "eng": "AMRO lifts Korea's 2026 growth forecast to 3.3%, sees 2.7% next year", "body": "아세안+3 거시경제조사기구(AMRO)가 올해 한국 경제성장률 전망을 3.3%로 상향 조정했다. 내년 성장률은 2.7%로 제시하며 물가 전망도 소폭 조정했다." }
               ]
             }
           ]
@@ -193,22 +192,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "OpenAI's Revenue Run Rate Stalls Near $50 Billion, Testing AI Valuations", "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56", "eng": "", "body": "OpenAI ended November with about $50 billion in annualized revenue — roughly unchanged from two months earlier and nearly 20% below its internal fourth-quarter target, according to people familiar with the matter. The report jolted AI and chip stocks on Friday." },
-                { "headline": "Nvidia Faces 10-Q Filing Delay Amid Huang Senate Grilling", "url": "https://www.wsj.com/", "eng": "", "body": "Nvidia's stock slid as reports said the company may miss its 10-Q filing deadline, breaking its practice of filing on the day of quarterly results. The delay comes a day after CEO Jensen Huang was grilled by senators over the diversion of its chips to China." }
+                { "headline": "OpenAI's Revenue Run Rate Stalls Near $50 Billion, Testing AI Valuations", "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56", "eng": "", "body": "OpenAI ended November with about $50 billion in annualized revenue — roughly unchanged from two months earlier and nearly 20% below its internal fourth-quarter target. The report jolted AI and chip stocks on Friday." },
+                { "headline": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls", "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645", "eng": "", "body": "Nvidia delayed its quarterly report, citing material weaknesses in internal controls over financial reporting. The disclosure added to concerns surrounding the chipmaker already buffeted by its CEO's Washington grilling." }
               ]
             },
             {
               "label": "2면",
               "articles": [
                 { "headline": "U.S. Economy Unexpectedly Loses 6,000 Jobs in November", "url": "https://www.wsj.com/economy/jobs", "eng": "", "body": "Employers shed 6,000 jobs in November, a sharp miss against forecasts of about 86,000 gains, even as the unemployment rate dipped to 4.0%. The weak print complicates the Federal Reserve's path ahead of its December meeting." },
-                { "headline": "Tech Rout Deepens as Oracle and CoreWeave Slide in AI Infrastructure Selloff", "url": "https://www.wsj.com/livecoverage/stock-market-today", "eng": "", "body": "Oracle fell nearly 9.5% and CoreWeave dropped sharply as the broad AI-infrastructure complex sold off. The rotation underscored how a single OpenAI report can reprice the entire AI build-out." }
+                { "headline": "Economists See Fed Hiking Twice More Over Coming Months", "url": "https://www.wsj.com/", "eng": "", "body": "Economists expect the Federal Reserve to raise interest rates at least two more times over the next several months as persistent inflation pushes policymakers to curb demand, with a quarter-point hike seen at the Dec. 8-9 meeting." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "Economists See Fed Hiking Twice More Over Coming Months", "url": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey", "eng": "", "body": "Economists expect the Federal Reserve to raise interest rates at least two more times over the next four months as persistent inflation pushes policymakers to curb demand. A quarter-point hike to 4.00%-4.25% is seen at the Dec. 8-9 meeting, followed by another in March." },
-                { "headline": "Stocks Slide as OpenAI Revenue and Nvidia Controversy Weigh on Markets", "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6", "eng": "", "body": "U.S. stocks closed lower on Friday as a sell-off in AI shares deepened. The S&P 500 dropped 1.47%, the Nasdaq 2.37% and the Dow 0.77%, with Nvidia and the semiconductor complex leading the declines." }
+                { "headline": "Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.", "url": "https://www.wsj.com/finance/stocks/stock-exchanges-will-be-open-all-night-traders-plan-to-wait-until-morning-7e2268d7", "eng": "", "body": "U.S. exchanges are moving toward near-24-hour trading. Proponents say it broadens access, while Wall Street warns of thinner liquidity and greater volatility during off-hours — reshaping how markets function." },
+                { "headline": "Schumer Won't Seek Re-Election in 2028 After Return as Majority Leader", "url": "https://www.wsj.com/politics/policy/schumer-wont-seek-re-election-in-2028-after-securing-majority-leader-role-c3b6ba2b", "eng": "", "body": "Senate Democratic leader Chuck Schumer said he will not seek re-election in 2028 after returning to the majority, setting off an early scramble for the party's Senate leadership." }
               ]
             }
           ]
@@ -220,22 +219,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "Economists See Fed Hiking Twice More Over Coming Months: Survey", "url": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey", "eng": "", "body": "Economists expect the Federal Reserve to raise rates at least two more times over the next four months, according to a Bloomberg survey, as persistent inflation pushes policymakers to curb demand. A quarter-point hike at the Dec. 8-9 meeting is seen by nearly all economists, followed by another in March." },
-                { "headline": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears", "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears", "eng": "", "body": "Bitcoin tumbled below $42,000 as warnings from U.S. national-security agencies that artificial intelligence could crack encryption triggered a flight from crypto, driving the broader digital-asset market lower." }
+                { "headline": "Economists See Fed Hiking Twice More Over Coming Months: Survey", "url": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey", "eng": "", "body": "Economists expect the Federal Reserve to raise rates at least two more times over the next four months, with a quarter-point hike at the Dec. 8-9 meeting seen by nearly all economists, followed by another in March." },
+                { "headline": "OpenAI Tells Staff to Target Revenue as 'North Star'", "url": "https://www.bloomberg.com/news/articles/2026-12-05/openai-tells-staff-to-target-revenue-as-north-star", "eng": "", "body": "OpenAI is telling employees to treat revenue growth as the company's 'north star' after its revenue run rate stalled near $50 billion, signaling a sharper focus on monetization ahead of a possible IPO." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors", "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors", "eng": "", "body": "Nvidia shares slid the most in two weeks after concerns about the chipmaker's slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to anxiety surrounding the embattled company. The stock fell as much as 9.3% intraday." },
-                { "headline": "How Around-the-Clock Stock Trading Is Poised to Reshape Markets", "url": "https://www.bloomberg.com/news/articles/2026-12-04/how-23-5-stock-market-trading-could-reshape-financial-markets", "eng": "", "body": "U.S. exchanges are preparing for near-24-hour trading, a shift proponents say broadens access but that Wall Street warns could thin liquidity and heighten volatility during off-hours — reshaping how markets function." }
+                { "headline": "Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors", "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors", "eng": "", "body": "Nvidia shares slid after concerns about the chipmaker's slow-to-arrive quarterly filing and disappointing growth at OpenAI added to anxiety surrounding the embattled company." },
+                { "headline": "How Around-the-Clock Stock Trading Is Poised to Reshape Markets", "url": "https://www.bloomberg.com/news/articles/2026-12-04/how-23-5-stock-market-trading-could-reshape-financial-markets", "eng": "", "body": "U.S. exchanges are preparing for near-24-hour trading, a shift proponents say broadens access but that Wall Street warns could thin liquidity and heighten volatility during off-hours." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "Fed, Bank of Canada Set to Raise Rates as Central Banks Tackle Inflation", "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes", "eng": "", "body": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of rate increases by the world's biggest central banks. With the Fed's hike already priced in, attention will focus on its plans for 2027." },
-                { "headline": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says", "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says", "eng": "", "body": "OpenAI's revenue is trailing an internal goal set for the final quarter, the Wall Street Journal reported, putting pressure on the AI firm ahead of its potential IPO. Growth has stalled since the end of the third quarter, driven partly by a sluggish GPT-6.2 debut." }
+                { "headline": "Fed, Bank of Canada Set to Raise Rates as Central Banks Tackle Inflation", "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes", "eng": "", "body": "The Federal Reserve and Bank of Canada are expected this week to kick off a year-end round of rate increases by the world's biggest central banks, with attention focused on the Fed's plans for 2027." },
+                { "headline": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says", "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says", "eng": "", "body": "OpenAI's revenue is trailing an internal goal set for the final quarter, putting pressure on the AI firm ahead of its potential IPO. Growth has stalled since the end of the third quarter, driven partly by a sluggish GPT-6.2 debut." }
               ]
             }
           ]
@@ -247,22 +246,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "Senators Rebuke Nvidia's Huang in Combative 3-Hour Hearing", "url": "https://nytimes.com/issue/todayspaper/2026/12/04/todays-new-york-times", "eng": "", "body": "Nvidia CEO Jensen Huang faced a combative three-hour Senate hearing, with lawmakers pressing him on the suspected diversion of the company's advanced chips to China and signaling the inquiry is only beginning." },
-                { "headline": "Trump Chooses Michael Waltz to Be White House Press Secretary", "url": "https://nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html", "eng": "", "body": "President Trump selected Michael Waltz, the U.S. ambassador to the United Nations and his former national security adviser, to serve as the next White House press secretary, filling a role vacant since mid-October." }
+                { "headline": "Jensen Huang's Downfall Costs the A.I. Boom a Top Backer", "url": "https://www.nytimes.com/2026/11/12/business/economy/jensen-huang-economy-nvidia-ai.html", "eng": "", "body": "Nvidia controls about 90 percent of the market for the most advanced A.I. chips. The turmoil at the company, as its CEO faces a Senate grilling over chips diverted to China, threatens a boom that has propped up the broader market." },
+                { "headline": "OpenAI's Revenue Growth Stalls, Testing the AI Boom's Math", "url": "https://www.nytimes.com/", "eng": "", "body": "OpenAI ended November with annualized revenue of roughly $50 billion, nearly 20% below its internal fourth-quarter target, reigniting questions about whether the investments powering the AI boom will pay off." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "OpenAI's Revenue Growth Stalls, Testing the AI Boom's Math", "url": "https://www.nytimes.com/", "eng": "", "body": "OpenAI ended November with annualized revenue of roughly $50 billion, nearly 20% below its internal fourth-quarter target, reigniting questions about whether the investments powering the AI boom will pay off." },
-                { "headline": "U.S. Economy Unexpectedly Loses 6,000 Jobs in November", "url": "https://www.nytimes.com/", "eng": "", "body": "Employers shed 6,000 jobs in November, a sharp miss against forecasts, even as the unemployment rate dipped to 4.0%. The weak report clouds the Federal Reserve's outlook ahead of its December policy meeting." }
+                { "headline": "U.S. Economy Unexpectedly Loses 6,000 Jobs in November", "url": "https://www.nytimes.com/", "eng": "", "body": "Employers shed 6,000 jobs in November, a sharp miss against forecasts, even as the unemployment rate dipped to 4.0%. The weak report clouds the Federal Reserve's outlook ahead of its December policy meeting." },
+                { "headline": "A.I.'s 'Circular Money Machine' Bolsters Tech's Dominance", "url": "https://www.nytimes.com/video/opinion/100000010591211/ais-circular-money-machine.html", "eng": "", "body": "Analysts and economists are increasingly asking whether the A.I. boom rests on a 'circular money machine' in which big tech firms fund each other's build-out, a dynamic that could unwind if demand disappoints." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "Prepping Goes Mainstream", "url": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html", "eng": "", "body": "Once the domain of fringe survivalists, keeping emergency stockpiles has gone mainstream, with everyday families storing supplies against disruptions from extreme weather to the anxieties stirred by the era's tech upheavals." },
-                { "headline": "Why So Many of Us Have Chronic Back Pain, and Why It Won't Go Away", "url": "https://www.nytimes.com/2026/11/24/magazine/back-pain-chronic-treatment.html", "eng": "", "body": "Low back pain is now the world's leading cause of disability, affecting some 619 million people, yet treatments often fail to help. The New York Times Magazine explores why the condition keeps spreading despite rising spending." }
+                { "headline": "A.I. and Market Whiplash", "url": "https://www.nytimes.com/2026/11/11/world/tech-stocks-ai-nvidia-china.html", "eng": "", "body": "A.I. is at the forefront of the U.S. economy, and stock markets around the world rise and fall with A.I. shares, particularly Nvidia. The whiplash underscores how concentrated the rally has become." },
+                { "headline": "Following Anthropic's Debut, How A.I. Became a Huge Chunk of the U.S. Economy", "url": "https://www.nytimes.com/", "eng": "", "body": "After Anthropic's market debut, A.I. now represents a huge share of the U.S. economy — and a growing source of risk if the sector's lofty valuations come under pressure." }
               ]
             }
           ]
@@ -274,22 +273,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "Nvidia scandal puts AI financing network in the spotlight", "url": "https://washingtonpost.com/business/2026/12/03/nvidia-scandal-puts-ai-financing-network-spotlight", "eng": "", "body": "Nvidia CEO Jensen Huang's testimony and the company's chip-diversion scandal have thrown the financing structure behind the AI boom into sharp relief, raising questions about how the industry's massive build-out is funded." },
-                { "headline": "Reported OpenAI slowdown fuels a fresh selloff", "url": "https://washingtonpost.com/business/2026/12/04/openai-slowdown-selloff/", "eng": "", "body": "A report that OpenAI's revenue growth is stalling reignited concerns about the AI build-out, fueling a fresh selloff in tech and semiconductor shares and dragging the broader market lower at the end of the week." }
+                { "headline": "Nvidia's Huang faces a blistering Senate grilling: 'You sold out your country'", "url": "https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/", "eng": "", "body": "Nvidia CEO Jensen Huang endured bipartisan anger as senators questioned his company's oversight and his judgment over an affair with a woman accused of being a Chinese spy." },
+                { "headline": "Reported OpenAI slowdown fuels a fresh selloff", "url": "https://www.washingtonpost.com/business/2026/12/04/openai-slowdown-selloff/", "eng": "", "body": "A report that OpenAI's revenue growth is stalling reignited concerns about the AI build-out, fueling a fresh selloff in tech and semiconductor shares and dragging the broader market lower to end the week." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "Anthropic CEO says Congress should act to slow down self-improving AI", "url": "https://washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai", "eng": "", "body": "Anthropic CEO Dario Amodei published a sequel to his earlier essay listing steps he believes Congress should take to reduce the risk of AI causing disaster, hours before OpenAI leaders released their own missive on controlling superintelligence." },
-                { "headline": "Nvidia is hiring a top executive to be its in-house export cop", "url": "https://washingtonpost.com/business/2026/11/08/nvidia-opens-investigation-into-ceo-over-relationship-with-suspected-chinese-spy/", "eng": "", "body": "Nvidia said it would hire a chief compliance officer with a direct line to its board, part of an effort to signal a focus on national security amid a spy scandal involving CEO Jensen Huang and the suspected diversion of advanced chips to China." }
+                { "headline": "Beyond Nvidia, Democrats set their sights on preventing AI's worst harms", "url": "https://www.washingtonpost.com/business/2026/12/04/ai-nvidia-regulation-congress-cyberattacks-trump/08ec3c08-eff2-11f1-9a60-dca748881cec_story.html", "eng": "", "body": "Nvidia CEO Jensen Huang's grilling in Congress previews what Democrats hope will be a new era for federal artificial-intelligence regulation, focused on national security and consumer protection." },
+                { "headline": "Here's why you should be worried about Nvidia. It's not Jensen Huang.", "url": "https://www.washingtonpost.com/business/2026/12/03/nvidia-scandal-puts-ai-financing-network-spotlight/", "eng": "", "body": "While Nvidia's CEO testifies before Congress, the more direct threat to Americans' personal finances is whether the AI investment math adds up — a question about the financing network behind the boom." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "Trump's arch blocked, as federal judge sides with D.C. and Virginia", "url": "https://washingtonpost.com/politics/2026/12/04/trumps-arch-blocked-federal-judge-sides-with-dc-virginia/", "eng": "", "body": "A federal judge sided with the District and Virginia to block the Trump administration's effort to build a monument arch, dealing the president a legal setback in a fight over federal and local authority." },
-                { "headline": "Hegseth's former chief of staff implores him to 'call it quits'", "url": "https://washingtonpost.com/national-security/2026/12/04/hegseths-former-chief-staff-implores-him-call-it-quits/", "eng": "", "body": "The former chief of staff to Defense Secretary Pete Hegseth implored his onetime boss to step aside, as turmoil at the Pentagon deepens and Trump is said to have asked allies who could replace him." }
+                { "headline": "Anthropic CEO says Congress should act to slow down self-improving AI", "url": "https://washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai", "eng": "", "body": "Anthropic CEO Dario Amodei published an essay listing steps he believes Congress should take to reduce the risk of AI causing disaster, as the industry debates how to control increasingly capable systems." },
+                { "headline": "Nvidia is hiring a top executive to be its in-house export cop", "url": "https://washingtonpost.com/business/2026/11/08/nvidia-opens-investigation-into-ceo-over-relationship-with-suspected-chinese-spy/", "eng": "", "body": "Nvidia said it would hire a chief compliance officer with a direct line to its board, part of an effort to signal a focus on national security amid a spy scandal involving its CEO." }
               ]
             }
           ]
@@ -301,22 +300,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "Bitcoin plunges below $50,000 on fears AI could crack its security", "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac", "eng": "", "body": "Bitcoin plunged below $50,000 as warnings that artificial intelligence could crack the cryptography underpinning digital assets triggered the steepest selloff in two years, wiping more than $2 trillion from the crypto market." },
-                { "headline": "US economy unexpectedly loses 6,000 jobs in November", "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba", "eng": "", "body": "The U.S. economy unexpectedly shed 6,000 jobs in November against expectations of solid gains, though the unemployment rate eased to 4.0%, clouding the outlook for the Federal Reserve's December rate decision." }
+                { "headline": "US economy unexpectedly loses 6,000 jobs in November", "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba", "eng": "", "body": "The U.S. economy unexpectedly shed 6,000 jobs in November against expectations of solid gains, though the unemployment rate eased to 4.0%, clouding the outlook for the Federal Reserve's December rate decision." },
+                { "headline": "OpenAI struggles to close $20bn funding round as investors cool", "url": "https://www.ft.com/", "eng": "", "body": "OpenAI is struggling to close a funding round as investors grow concerned the AI giant might be overvalued, a sign that the AI boom's financing terms are tightening after its growth stalled." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "OpenAI struggles to close $20bn funding round as investors cool", "url": "https://www.ft.com/", "eng": "", "body": "OpenAI is struggling to close a $20 billion funding round as investors grow concerned the AI giant might be overvalued, the Financial Times reported. The company has cut its original fundraising target and lowered its proposed valuation." },
-                { "headline": "OpenAI and Anthropic disclosures triggered US encryption warning", "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39", "eng": "", "body": "Internal cryptographic findings from OpenAI and Anthropic are said to have triggered a U.S. government warning about encryption security, linking the AI industry's advances to fresh concerns over the safety of cryptographic systems." }
+                { "headline": "OpenAI and Anthropic disclosures triggered US encryption warning", "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39", "eng": "", "body": "Internal cryptographic findings from OpenAI and Anthropic are said to have triggered a U.S. government warning about encryption security, linking the AI industry's advances to fresh concerns over the safety of cryptographic systems." },
+                { "headline": "AI believers hold the line after Nvidia ructions", "url": "https://www.ft.com/", "eng": "", "body": "Stock market bulls largely shrugged off concerns about Nvidia's governance troubles, arguing that the AI build-out remains intact even as a single OpenAI report reprices the sector." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "US tech stocks fall after Huang's testimony in Washington", "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410", "eng": "", "body": "U.S. technology stocks fell after Nvidia chief Jensen Huang's testimony in Washington, as investors weighed the implications of export controls and national-security scrutiny for the AI industry's growth trajectory." },
-                { "headline": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures", "url": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e", "eng": "", "body": "Arm's chief executive secured a pay package worth hundreds of millions of dollars, a deal that follows overtures from Nvidia and underscores the intense competition for leadership in the semiconductor industry." }
+                { "headline": "How long can investors continue to buy the dip?", "url": "https://www.ft.com/", "eng": "", "body": "As AI and semiconductor shares swing wildly, investors are weighing whether the buy-the-dip reflex can continue to hold, or whether the market's AI-driven concentration makes it more fragile." },
+                { "headline": "US tech stocks fall after Huang's testimony in Washington", "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410", "eng": "", "body": "U.S. technology stocks fell after Nvidia chief Jensen Huang's testimony, as investors weighed the implications of export controls and national-security scrutiny for the AI industry's growth trajectory." }
               ]
             }
           ]
