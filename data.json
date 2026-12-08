@@ -1,72 +1,73 @@
 {
-  "date": "2026-12-08",
-  "dateLabel": "2026년 12월 8일(화요일)",
-  "generatedAt": "2026-12-08T07:15:00+09:00",
+  "date": "2026-12-09",
+  "dateLabel": "2026년 12월 9일(수요일)",
+  "generatedAt": "2026-12-09T07:15:00+09:00",
   "ticker": [
-    { "name": "KOSPI", "value": "5,223.94", "change": "▼0.34%", "dir": "down" },
-    { "name": "KOSDAQ", "value": "707.27", "change": "▼0.58%", "dir": "down" },
-    { "name": "S&P 500", "value": "7,222.57", "change": "▼1.02%", "dir": "down" },
-    { "name": "나스닥", "value": "23,826.04", "change": "▼1.49%", "dir": "down" },
-    { "name": "다우", "value": "50,420.85", "change": "▼0.67%", "dir": "down" },
-    { "name": "원/달러", "value": "1,312.32", "change": "▼0.57%", "dir": "down" }
+    { "name": "KOSPI", "value": "5,328.41", "change": "▲+2.00%", "dir": "up" },
+    { "name": "KOSDAQ", "value": "729.53", "change": "▲+3.15%", "dir": "up" },
+    { "name": "S&P 500", "value": "7,258", "change": "▲+0.50%", "dir": "up" },
+    { "name": "나스닥", "value": "24,016", "change": "▲+0.80%", "dir": "up" },
+    { "name": "다우", "value": "50,738.44", "change": "▲+0.63%", "dir": "up" },
+    { "name": "원/달러", "value": "1,318.96", "change": "▼-0.07%", "dir": "down" }
   ],
   "keywords": [
     {
-      "label": "① LG엔솔 사이버 공격으로 국내외 15개 공장 동시 '셧다운' — 사상 초유",
-      "desc": "LG에너지솔루션이 외부 사이버 공격(랜섬웨어)을 받아 국내외 15개 전 공장 가동을 일제히 중단했다. 국내 대기업이 해킹으로 글로벌 생산라인 전체를 멈춘 것은 처음. 하루 피해액 650억~1,100억원 추산. LG CNS가 계열사 클라우드PC 등을 즉시 차단하며 비상체제에 돌입했고, 산업계 전체로 '셧다운 공포'가 번지며 '경제안보 차원 대응' 요구가 커졌다."
+      "label": "① 코스피 5,328.41(+2.00%) 급반등 — '실수요' 아닌 '주주환원·자사주' 순환매 주도",
+      "desc": "코스피가 2.11% 하락 출발해 장중 5,105.98까지 밀린 뒤 상승 전환, 시가-종가 차 214.77p의 극적 반전으로 5,328.41(+2.00%)에 마감했다. 코스닥은 +3.15%로 730선에 근접. 다만 외국인 -1조50억·개인 -2,176억이 판 가운데 기관 +3,083억과 기타법인(자사주 포함) +9,041억이 상승을 받친 '순환매 장세'로, 추세 전환보다 저가 매수·자사주 매입 성격이 짙다."
     },
     {
-      "label": "② 테슬라·스페이스X '세기의 합병' 무산 — 테슬라 주가 10% 급락",
-      "desc": "일론 머스크가 이끄는 테슬라와 스페이스X가 기업가치 산정 이견으로 합병 협상을 종료했다. 성사 시 시총 3.5조달러 규모의 역대 최대 M&A로 주목받았지만, 테슬라 주주가 받을 스페이스X 지분의 교환비율을 두고 합의하지 못했다. 테슬라는 10.36% 급락, 스페이스X는 2.9% 하락하며 뉴욕증시를 짓눌렀다."
+      "label": "② FOMC, 한국시간 12/10 새벽 4시 — 25bp 인상 확실시, 진짜 관전 포인트는 '2027년 점도표'",
+      "desc": "연준은 12/9(미 동부시간) 회의에서 기준금리를 3.75~4.00%에서 4.00~4.25%로 25bp 인상할 것으로 시장은 95~99% 확률로 반영했다. 인상 자체는 기정사실이라 시장의 초점은 내년 인상 경로를 보여주는 점도표와 파월(워시) 기자회견. 같은 주 12/10 미 11월 CPI·국내 선물·옵션 동시만기까지 겹쳐 변동성이 정점에 이르는 구간이다."
     },
     {
-      "label": "③ 코스피 낙폭 축소(-0.34%) — '바닥'이 아닌 '매도 속도 조절'",
-      "desc": "전일 -5% 급락 다음 날 코스피가 -0.34%로 버텼다. 외국인 순매도가 9,000억대에서 5,863억원으로 축소(60% 수준), 삼성전자(-1.75%)·SK하이닉스(-1.52%) 낙폭도 -1%대로 줄었다. 다만 3일 연속 순매도에 코스닥 700선이 장중 깨진 점을 들어 '바닥 확인'보다 '속도 조절'로 읽는 게 정확하다."
+      "label": "③ 번스타인 '메모리 정점론' 공식화 — 삼성전자·SK하이닉스 목표가 대폭 하향",
+      "desc": "번스타인이 낸드 6개월·D램 12개월 내 가격 정점을 예고하며 삼성전자 목표가를 44만→23만원(-47.7%), SK하이닉스를 270만→160만원(-40.7%), 마이크론을 1,300→760달러로 줄하향했다. 미국 수출통제 강화로 중국 클라우드 수요가 꺾이고 최근 2~3개월 메모리 현물가가 약세를 보인 것이 이유다."
     },
     {
-      "label": "④ 이번 주 분수령: 12/10 FOMC·점도표 + 엔비디아 10-Q 제출",
-      "desc": "12/10 새벽(한국시간) FOMC에서 25bp 인상이 사실상 확정 반영된 가운데, 관심은 '내년 인상 경로(점도표)'와 '엔비디아 회계 신뢰(10-Q 지연)'로 이동했다. 대만 TAIEX -5.07%, TSMC -5.31% 등 아시아·유럽 반도체 동반 약세. 1월 추가 인상 확률 약 65%(CME FedWatch)."
+      "label": "④ 테슬라-스페이스X 합병 무산·엔비디아 10-Q 지연 — AI 투자 심리 압박, 브로드컴 실적이 가림막",
+      "desc": "시총 3.5조달러 규모로 추산되던 테슬라-스페이스X '세기의 합병'이 기업가치 이견으로 결렬되며 테슬라가 10%대 급락했고, 엔비디아는 내부통제 중대 취약점으로 분기보고서(10-Q) 제출을 연기했다. 12/9 장 마감 후 브로드컴 실적이 AI 반도체 심리의 가늠자가 될 전망이다."
     }
   ],
   "morning": {
-    "date": "2026-12-08",
-    "headline": "코스피 5,223.94(-0.34%) 낙폭 축소 — 매도 속도 둔화 속 FOMC(12/10)·엔비디아 10-Q가 분수령, 테슬라·스페이스X 합병 무산·LG엔솔 사이버 공격",
-    "weather": "☁️ 서울 7°C(체감 5°C) · 습도 84% · 바람 9km/h — 약한 이슬비가 내리는 화요일 아침입니다. 우산 챙기시고, 빗길 출근길 미끄럼과 체감 온도 낮음에 유의하세요.",
-    "schedule": "📅 화요일 — 오늘 일정: 18:00 저녁 김승록 상무님. 오늘의 업무 포커스는 ① 내일(12/9) 팀단위 보고 앞둔 [Z-P3] 2027 세부사업계획 초안 확정·2차 리뷰(12/2) 정리, ② [Z-P4] 다면평가(12/10) 준비·평가대상자 확정. 퇴근 전 30분은 비워두시고, 밀린 항목은 '종료' 또는 '일정 재설정'만 정리하고 넘어가세요.",
+    "date": "2026-12-09",
+    "headline": "코스피 5,328.41(+2.00%) 기관·자사주 주도 급반등 — FOMC(12/10 새벽) 25bp 인상 확실시, 번스타인 메모리 정점론·테슬라-스페이스X 합병 무산 겹친 변동성 구간",
+    "weather": "🌧️ 서울 6°C(체감 3°C) · 이슬비 · 습도 84% · 바람 13km/h — 비·눈이 이어지는 수요일 아침, 강원 산지엔 폭설 예보까지 있습니다. 우산 챙기시고 빗길 운전·미끄럼에 유의하세요.",
+    "schedule": "📅 수요일 — 오늘 일정: 21:00 은경 생일(Wife_share). 업무 포커스는 ① [Z-P3] 2027 세부사업계획 보고(각 팀 단위, 오늘), ② 내일(12/10) 다면평가 실시·창립기념포상 품의 대비 — 평가 대상자 명단과 포상 후보 취합은 오늘 퇴근 전 확정. 저녁 생일 일정이 있으니 20:30 이전에 업무를 닫는 걸 권합니다.",
     "domestic": {
-      "kospi": { "value": "5,223.94", "change": "▼ -0.34% (-17.61p)", "changeRate": "-0.34%", "rate": "-0.34%" },
-      "kosdaq": { "value": "707.27", "change": "▼ -0.58% (-4.12p)", "changeRate": "-0.58%", "rate": "-0.58%" },
+      "kospi": { "value": "5,328.41", "change": "▲ +2.00% (+104.47p)", "changeRate": "+2.00%", "rate": "+2.00%" },
+      "kosdaq": { "value": "729.53", "change": "▲ +3.15% (+22.26p)", "changeRate": "+3.15%", "rate": "+3.15%" },
       "supply": {
-        "foreign": "외국인 -5,863억 (3일 연속 순매도, 12/4 약 9,264억 대비 60% 수준으로 축소)",
-        "institution": "기관 -3,037억",
-        "individual": "개인 -17억 (코스닥 +2,278억 순매수로 지수 방어)",
-        "usdkrw": "1,312.32원 (원/달러, -0.57% / 12/7 주간거래 잠정 기준)",
-        "change": "주간 원화 강세 지속 — 위험회피(금↑)와 원화 강세가 동시 출현한 조합"
+        "foreign": "외국인 -1조50억 (유가증권시장 순매도, 넥스트레이드 합산 -9,432억)",
+        "institution": "기관 +3,083억",
+        "individual": "개인 -2,176억",
+        "usdkrw": "1,318.96원 (ECB 주간 기준 / 장중 1,320~1,321원대 등락, 매체별 보도 엇갈림)",
+        "change": "급락 출발 후 2% 급등 — 시가-종가 차 214.77p의 극적 반전. 상승은 기타법인(자사주) +9,041억이 주도"
       },
-      "comment": "월요일(12/7) 코스피는 전일 -5% 급락 다음 날 -0.34%(5,223.94)로 낙폭을 대폭 줄이며 버텼다. 장중 5,128.12까지 밀린 뒤 낙폭 절반 이상 회복했고, 코스닥은 700선을 장중 이탈(699.57)했다가 707.27로 마감했다. 외국인 순매도가 9,000억대에서 5,863억원으로 축소된 게 핵심으로, 삼성전자(-1.75%, 185,500원)·SK하이닉스(-1.52%, 123만4,000원)도 전일 급락 대비 낙폭을 크게 줄였다. 다만 반도체·이차전지 약세는 지속(피에스케이홀딩스 -6.82% 등). 해외는 대만 TAIEX -5.07%(사상 4번째 낙폭), TSMC -5.31%로 아시아·유럽 반도체 동반 약세가 이어졌다."
+      "comment": "12/8(화) 코스피는 2.11% 하락 출발해 장중 5,105.98까지 밀린 뒤 상승 전환, 5,328.41(+2.00%, +104.47p)로 마감했다. 코스닥은 729.53(+3.15%)으로 730선에 바짝 다가섰다. 그러나 상승의 '질'이 문제다. 유가증권시장에서 외국인 -1조50억, 개인 -2,176억이 판 반면 기관 +3,083억과 기타법인(자사주 포함) +9,041억이 지수를 끌어올렸다. 즉 실수요 매수라기보다 주주환원·자사주·저가 순환매가 만든 반등으로, 반도체 투톱(삼성전자 +0.81%, SK하이닉스 +2.92%)의 막판 상승도 추세 전환 신호로 읽기 어렵다. 이차전지에서는 LG에너지솔루션이 사이버공격 복구 호재로 +7.95% 급등했다. FOMC(12/10 새벽)·동시만기(12/10)를 앞두고 베타를 키울 자리가 아니라는 판단이다."
     },
     "overseas": {
-      "dow": { "value": "50,420.85", "change": "▼ -0.67% (-339.94p)", "changeRate": "-0.67%" },
-      "sp500": { "value": "7,222.57", "change": "▼ -1.02% (-74.50p)", "changeRate": "-1.02%" },
-      "nasdaq": { "value": "23,826.04", "change": "▼ -1.49% (-360.74p)", "changeRate": "-1.49%" },
-      "oil": { "note": "달러인덱스 104.64(-0.25%) · 금 $3,784.24(+3.55%) · 비트코인 47,479달러(+2%, 전주 -22% 후 반등) · 브렌트유 91.63달러(-1.41%)" },
-      "keyStocks": "월요일(12/7) 뉴욕 3대 지수는 테슬라·스페이스X 합병 무산과 엔비디아 약세에 일제히 하락했다. 테슬라 -10.36%(368.12달러), 스페이스X -2.9%가 시장을 짓눌렀고, 엔비디아 -5.72%(130.87달러)는 10-Q 제출 지연(내부통제 중대 결함) 여파로 10월 고점 대비 시총 2.5조달러가 증발했다. 나스닥 -1.49%가 상대적으로 낙폭이 컸고, S&P 500은 10월 사상최고 대비 약 -7%에 머물고 있다. 12/9(수) FOMC 25bp 인상이 사실상 확정 반영된 가운데 1월 추가 인상 확률은 약 65%."
+      "dow": { "value": "50,738.44", "change": "▲ +0.63% (+317.83p)", "changeRate": "+0.63%" },
+      "sp500": { "value": "7,258", "change": "▲ +0.50%대 (장 마감 무렵, 최종 집계 전)", "changeRate": "+0.50%" },
+      "nasdaq": { "value": "24,016", "change": "▲ +0.80%대 (장 마감 무렵, 최종 집계 전)", "changeRate": "+0.80%" },
+      "oil": { "note": "금 $3,784.24(주간 종가, +3.55%) · 비트코인 $47,570(+2.5%) · 김치프리미엄 4.81%(연중 최고) · 나스닥 23시간 거래 개시(12/6~)" },
+      "keyStocks": "미국 12/8(화)은 FOMC를 하루 앞두고 기술주가 반등했다. 다우 50,738.44(+0.63%, +317.83p)로 마감했고, S&P500·나스닥도 상승 마감했다. 4거래일 연속 하락하던 엔비디아가 반등(0.8%대)하며 시장을 이끌었고, 소프트웨어 강세가 반도체 약세를 상쇄했다. 전일(12/7) 테슬라 -10.36%(스페이스X 합병 무산)와 엔비디아 -5.72%(10-Q 제출 지연)의 급락이 AI 투자 심리를 눌렀던 만큼, 이날은 '숨 고르기' 반등으로 해석된다. 본격 방향성은 12/9 장 마감 후 브로드컴 실적과 12/10 새벽 FOMC 결과·점도표에서 정해질 전망."
     },
-    "topNews": "코스피 5,223.94(-0.34%) 낙폭 축소 — 매도 속도 둔화 속 FOMC(12/10)·엔비디아 10-Q가 분수령, 테슬라·스페이스X 합병 무산·LG엔솔 사이버 공격",
+    "topNews": "코스피 5,328.41(+2.00%) 기관·자사주 주도 급반등 — FOMC(12/10 새벽) 25bp 인상 확실시, 번스타인 메모리 정점론·테슬라-스페이스X 합병 무산 겹친 변동성 구간",
     "otherNews": [
-      "(Reuters) 12/7 뉴욕 3대 지수 하락. 12/9(수) FOMC 25bp 인상 사실상 확정, 1월 추가 인상 확률 약 65%(CME FedWatch). 골드만삭스 \"비둘기적 전환은 주가에 우호적\"",
-      "(Reuters·Fortune) 엔비디아 수요일까지 10-Q 제출 의무, 젠슨 황 CEO 하원 정보위 비공개 청문 출석 예정. 미국 주식 23시간 거래 시대 개막(12/6 밤)",
-      "(Reuters) 오픈AI 4분기 내부 매출 목표 미달 보도가 AI 인프라주 조정 방아쇠. S&P500 AI 인프라 종목 10월 고점 대비 -22%",
-      "(국내 정치) 더불어민주당 12/8 의원총회에서 조희대 대법원장 탄핵소추안 논의, 12/9 본회의 보고 가능성. 서울중앙지법 부장판사 \"부당한 탄핵 반대\"",
-      "(MBC) 엔비디아 대만 직원, AI 서버 74대 중국 밀수출 적발 — 부당이익 279억원 규모",
-      "(LG엔솔) 사이버 공격에 국내외 15개 공장 동시 셧다운 — 국내 대기업 글로벌 생산라인 전체 중단 사상 처음, 하루 피해 650억~1,100억원 추산",
-      "(국제) 이스라엘 야권 지도자 \"정부 구성 완료\" 선언 — 네타냐후 19년 집권 마무리 가시화"
+      "(연합뉴스) 코스피 기관·기타법인 순매수에 2% 올라 5,328.41 마감 — 외국인 -1조50억·개인 -2,175억 순매도, 기타법인(자사주) +9,041억 순매수",
+      "(번스타인) 메모리 가격 정점론 공식화 — 낸드 6개월·D램 12개월 내 정점 전망. 삼성전자 23만원·SK하이닉스 160만원·마이크론 760달러로 목표가 하향",
+      "(Reuters) 12/8 美 증시 기술주 반등 — 다우 +0.63% 마감, FOMC 앞두고 엔비디아 4거래일 만에 반등",
+      "(FT) 이코노미스트들, 연준 연속 추가 인상 전망 — FT 설문. 12/9 25bp 인상 후 내년 초 추가 인상 가능성",
+      "(WaPo) 트럼프, 금리 인상 예고한 연준 비판 — 12/9 인상 앞두고 워시 의장과 대립각",
+      "(LG엔솔) 사이버공격 피해 공장 15곳 중 13곳 재가동 — 사흘 만에 정상화 수순, 주가 +7.95%",
+      "(뉴스1) 비트코인 급락에 국내 거래대금 2.3배 급증 — 김치프리미엄 4.81%로 연중 최고",
+      "(MK) '주가 누르기 방지법' 국회 통과 — 저PBR 지주사·주주환원 기업 재평가, CJ대한통운 1,000억 자사주 소각"
     ],
     "email": {
       "google": "",
-      "note": "🟢 오늘 모닝브리핑 주요 뉴스는 LG엔솔 사이버 공격·테슬라-스페이스X 합병 무산·FOMC 앞두고 코스피 낙폭 축소. 📧 이번 수집에서 Gmail 데이터가 비어 있어 별도 메일 요약 항목 없음."
+      "note": "🟢 오늘 모닝브리핑 주요 뉴스는 FOMC 25bp 인상 확실시·번스타인 메모리 정점론·테슬라-스페이스X 합병 무산·코스피 기관·자사주 주도 급등. 📧 이번 수집에서 Gmail 데이터가 비어 있어 별도 메일 요약 항목 없음."
     },
-    "insight": "💡 형, 화요일 아침입니다. 어제 코스피가 전일 -5% 다음 날 -0.34%로 버텼다는 게 오늘의 유일한 실질 정보입니다. 외국인 순매도가 9,000억대에서 5,863억으로 줄었고, 삼성전자·하이닉스 낙폭이 -1%대로 축소된 건 '바닥 확인'이 아니라 '매도 속도 조절'입니다. 3일 연속 순매도에 코스닥 700선이 장중 깨졌으니 안심할 구간은 아닙니다.\n\n이번 주의 진짜 분수령은 두 개입니다. 12/10 새벽 FOMC 결과·점도표, 그리고 같은 주 엔비디아 10-Q 제출입니다. 금리 인상은 이미 반영됐으니 시장이 흔들릴 지점은 '내년 인상 경로'(점도표)와 '회계 신뢰' 둘입니다. 다 우리가 통제 못 하는 변수이니, 오늘 업무 판단은 시장 예측이 아니라 마감 일정 기준으로 하세요.\n\n오늘 실무는 하나로 좁혀집니다 — 내일 12/9 팀단위 세부사업계획 보고. 팀별 초안은 오전에 받고 오후에 숫자·근거만 검증하는 방식이 안전합니다. 12/4 충격 이후이니 AI 투자 항목에 하방 시나리오 한 단락을 넣으면 회장님·그룹본부 질문의 8할은 선제적으로 막힙니다. 그리고 오늘은 국회 의원총회(탄핵소추안 논의)가 있는 날이니, 사업계획과 겹치지 않게 오전에 임원 동향을 한 번 확인해 두세요.\n\n저녁 18:00 김승록 상무님 일정이 있습니다. 퇴근 전 30분은 비워두시고, 낮에 무리해서 밀린 항목(조직개편 11/30, 정보통신망법 11/20)까지 손대지 마세요. 목록은 정직할 때만 쓸모가 있으니 '종료' 또는 '일정 재설정'만 정리하고 넘어가시길 권합니다."
+    "insight": "💡 형, 수요일 아침입니다. 어제 코스피가 2% 급등했지만 이 반등의 '질'을 봐야 합니다. 지수를 끌어올린 건 외국인·개인이 아니라 기관과 자사주(기타법인 +9,041억)입니다. 즉 실수요 매수라기보다 주주환원·저가 순환매가 만든 반등이라, 오늘 밤 FOMC와 12/10 동시만기를 앞두고 베타를 키울 자리는 아니라고 봅니다.\n\n이번 주의 진짜 관전 포인트는 금리 인상(25bp은 기정사실)이 아니라 내년 경로를 보여주는 '점도표'입니다. 여기에 12/9 브로드컴 실적, 12/10 미 CPI·국내 동시만기가 한 주에 몰려 변동성 정점 구간입니다. 우리가 통제 못 하는 변수이니, 오늘 업무 판단은 시장 예측이 아니라 마감 일정 기준으로 잡으세요.\n\n번스타인의 메모리 정점론은 오늘 2027 세부사업계획 보고에 바로 연결됩니다. 메모리 다운사이클이 IT·제조 고객사의 투자·채용 조정으로 이어지면 아웃소싱·교육·컨택센터 수요에 2~3분기 시차로 닿습니다. 보고에 '경기 민감 고객 비중'과 '연간 계약 갱신 예정액' 두 줄만 숫자로 붙여도 내년 상반기 물량 조정 때 방어 논리가 생깁니다.\n\n오늘 실무는 Z-P3 보고에 올인하시고, 내일 겹치는 다면평가·창립기념포상의 준비물(평가 대상자 명단·포상 후보 취합)은 퇴근 전에 확정해 두세요. 저녁 21시 은경 생일이니 20:30 이전에 업무를 닫는 걸 권합니다. 환율은 매체별로 1,320.2원(상승)과 1,314.4원(하락)으로 엇갈리니 인용 시 '1,320원 부근 등락'으로 정리하는 게 안전합니다."
   },
   "sections": {
     "kor": {
@@ -79,25 +80,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "사이버 테러에 … LG엔솔 全공장 멈췄다", "url": "https://www.mk.co.kr/news/business/12228129", "eng": "Cyberattack halts all LG Energy Solution plants", "body": "LG에너지솔루션이 외부 랜섬웨어 공격을 받아 국내외 배터리 공장 15곳의 가동을 일제히 중단했다. 국내 대기업이 해킹 여파로 글로벌 생산라인 전체를 멈춘 것은 사상 처음으로, 하루 피해액은 650억원으로 추산된다. 사업장은 순차적으로 재가동 중이다." },
-                { "headline": "테슬라·스페이스X '세기의 합병' 무산", "url": "https://www.mk.co.kr/news/it/12228314", "eng": "Tesla-SpaceX 'merger of the century' collapses", "body": "일론 머스크가 이끄는 테슬라와 스페이스X의 합병 협상이 기업가치 이견으로 무산됐다. 성사 시 시총 3.5조달러에 달할 '세기의 합병'으로 주목받았지만 양사가 몸값을 좁히지 못했다." },
-                { "headline": "'대주주만 돈버는 M&A안돼'… 정부안 제동 건 자본시장委", "url": "https://www.mk.co.kr/news/stock/12228133", "eng": "Capital Markets Committee blocks 'pro-controlling shareholder' M&A rule", "body": "자본시장위원회가 '50%+1' 의무공개매수 도입 등을 담은 정부안에 제동을 걸었다. 유진증권의 다올투자증권 인수 등을 두고 일반주주 보호가 충분하지 않다는 판단이다." },
-                { "headline": "與 '조희대 탄핵안' 8일 의총 보고 … 서울중앙지법 법관 '반대성명'", "url": "https://www.mk.co.kr/news/politics/12228132", "eng": "Ruling party reports chief-justice impeachment plan; judges oppose", "body": "더불어민주당이 조희대 대법원장 탄핵소추안을 12/8 의원총회에서 보고한다. 서울중앙지법 법관들이 '부당한 탄핵 반대' 반대성명을 내며 사법부 내 반발이 확산되고 있다." }
+                { "headline": "주가 누르기 방지법 국회 통과…지주회사들 일제히 반등", "url": "https://www.mk.co.kr/news/stock/12229304", "eng": "Anti-share-price-suppression law passes; holding companies rally", "body": "PBR이 낮은 기업의 상속·증여 시 순자산·이익 기준으로 평가하도록 하는 '주가 누르기 방지법'이 국회를 통과하며 지주회사 주가가 일제히 상승했다. 최대주주의 주가 의도적 저평가 유인을 없애 주주환원 확대를 유도하는 게 골자다." },
+                { "headline": "코스피 2% 급등해 5,328 마감…외국인 1조 순매도에도 기관·자사주가 방어", "url": "https://www.mk.co.kr/", "eng": "Kospi surges 2% to 5,328 despite foreign selling, institutions defend", "body": "코스피가 2.11% 하락 출발해 장중 5,105까지 밀린 뒤 상승 전환, 5,328.41(+2.00%)로 마감했다. 외국인 1조원대 순매도에도 기관과 기타법인(자사주)이 지수를 끌어올렸다." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "\"사람과 통화할게요\"… 소비자원, AI비서 응대 제한", "url": "https://www.mk.co.kr/news/business/12228053", "eng": "Consumer agency restricts AI-assistant handling amid 'AI agency' pushback", "body": "한국소비자원이 인공지능(AI) 비서의 응대를 제한하기로 했다. 'AI 대리권'을 둘러싼 잇단 제동 속에, 소비자가 원하면 사람과 직접 통화할 수 있도록 하는 조치다." },
-                { "headline": "\"신용대출로 버틴다\"… 저소득층 빚 32%↑", "url": "https://www.mk.co.kr/news/economy/12228083", "eng": "Low-income household debt jumps 32% on credit loans", "body": "가계빚 증가세가 저소득층에 집중되며 신용대출이 32% 늘었다. 고금리·경기 둔화 속 취약계층이 신용대출로 버티는 양상으로, 가계부채 리스크 관리가 과제로 떠올랐다." }
+                { "headline": "번스타인 '메모리 정점론'…삼성전자·SK하이닉스 목표가 대폭 하향", "url": "https://www.mk.co.kr/", "eng": "Bernstein flags memory peak, slashes Samsung and SK hynix targets", "body": "번스타인은 낸드 6개월·D램 12개월 내 가격 정점을 예고하며 삼성전자 목표가를 44만→23만원, SK하이닉스를 270만→160만원, 마이크론을 1,300→760달러로 줄줄이 하향했다. 수출통제 강화로 중국 수요가 꺾인 것이 배경이다." },
+                { "headline": "FOMC 25bp 인상 사실상 확정…관전 포인트는 내년 점도표", "url": "https://www.mk.co.kr/", "eng": "Fed 25bp hike all but certain; dot plot the real focus", "body": "연준이 12/9 회의에서 기준금리를 4.00~4.25%로 25bp 올릴 것이란 게 시장의 95% 이상 합의다. 인상 자체보다 내년 추가 인상 횟수를 보여주는 점도표가 증시 방향을 가를 전망이다." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "혼밥석에 마라탕·간편식까지 … 달라진 軍급식", "url": "https://www.mk.co.kr/news/business/12228004", "eng": "Military meals get a makeover with hot pot and convenience food", "body": "군 급식이 1인 혼밥석과 마라탕·간편식 등으로 다양화하고 있다. 장병 식생활 변화와 간부·병사 선호를 반영한 급식 개편으로, 조달 시장에도 변화가 일고 있다." },
-                { "headline": "테슬라 몸값 놓고 시각차 커… 머스크의 'AI 제국' 구상 타격", "url": "https://www.mk.co.kr/news/world/12228307", "eng": "Tesla-SpaceX valuation gap deals a blow to Musk's 'AI empire' vision", "body": "테슬라와 스페이스X가 지분 교환가치를 두고 시각차를 좁히지 못했다. 합병 무산으로 xAI·스페이스X·테슬라를 아우르려던 머스크의 'AI 제국' 구상이 타격을 입었다." },
-                { "headline": "주52시간에 제조업 고용 8%·매출 14% 증발, 부작용 직시해야 [사설]", "url": "https://www.mk.co.kr/news/editorial/12228012", "eng": "Editorial: 52-hour week cut manufacturing jobs 8% and sales 14%", "body": "국책연구기관 분석을 빌려 주 52시간제가 제조업 고용 8%·매출 14% 감소로 이어졌다는 사설. 근로시간 규제의 부작용을 직시하고 노동시장 유연성 확보가 필요하다고 주장했다." }
+                { "headline": "비트코인 급락에 국내 거래대금 2.3배…김치프리미엄 연중 최고", "url": "https://www.mk.co.kr/", "eng": "Bitcoin plunge doubles Korean trading, kimchi premium at record", "body": "비트코인 급락을 계기로 국내 저가 매수세가 몰리며 거래소 일평균 거래대금이 2.3배로 늘었고, 국내외 가격차인 '김치프리미엄'이 4.81%로 연중 최고를 기록했다." },
+                { "headline": "다이아나 시핑, 아쿠아리우스 용선 연장…695만달러 매출", "url": "https://www.mk.co.kr/news/stock/12229489", "eng": "Diana Shipping extends Aquarius charter for $6.95m revenue", "body": "다이아나 시핑이 아쿠아리우스 선박의 용선 계약을 연장하며 약 695만달러의 매출을 확보했다. 신규 용선은 2026년 12월 18일 시작될 예정이다." }
               ]
             }
           ]
@@ -109,22 +107,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "사이버 공격 당한 LG엔솔, 전세계 공장 동시에 'OFF'", "url": "https://www.khan.co.kr/article/202612072108005", "eng": "Cyberattack forces LG Energy Solution to switch off all plants worldwide", "body": "LG에너지솔루션이 외부 사이버 공격을 받아 국내외 모든 생산시설의 가동을 멈췄다가 절반가량 재개했다. 국내 대기업이 사이버 공격에 글로벌 생산라인 전체를 중단한 것은 처음이다." },
-                { "headline": "與 '조희대 탄핵안' 8일 의총 보고 … 사법부 반발 확산", "url": "https://www.khan.co.kr/", "eng": "Ruling party reports chief-justice impeachment at Dec. 8 general meeting", "body": "민주당이 조희대 대법원장 탄핵소추안을 12/8 의원총회에서 보고한다. 전국법관대표회의·법원장회의에 이어 서울중앙지법 판사들까지 반대 입장을 내며 사법부 반발이 커지고 있다." }
+                { "headline": "귤·딸기·사과 풍작에 가격 하락…잦은 비는 변수", "url": "https://www.khan.co.kr/article/202612090705001", "eng": "Bumper harvest pushes down fruit prices, rain a wild card", "body": "올해 노지감귤 생산량이 지난해보다 5.1% 늘어난 43만2000t에 달하고 이달 출하량도 5.3% 증가할 전망이라 가격이 내려갈 것으로 보인다. 다만 잦은 비가 수확·품질에 변수로 작용하고 있다." },
+                { "headline": "[2026년 12월 09일 날씨] 오늘도 비·눈…강원 산지엔 폭설", "url": "https://www.khan.co.kr/article/202612082048025", "eng": "Rain and snow continue, heavy snow in Gangwon mountains", "body": "12월 9일은 전국적으로 비·눈이 이어지겠고, 강원 산지에는 폭설이 예상된다. 빙판길과 가시거리 저하로 교통 안전에 각별한 주의가 필요하다." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "셧다운 넘어 산업계 전체로 파장 우려… \"핵심 기능 보호해야\"", "url": "https://www.khan.co.kr/article/202612072018005", "eng": "Experts warn LG cyberattack could ripple across industry", "body": "LG에너지솔루션 공격 이후 LG CNS가 계열사 클라우드PC 운영 비상대응체계에 돌입하고 시스템을 즉시 차단했다. 전문가들은 핵심 기능 유지 방안 마련이 시급하다고 지적한다." },
-                { "headline": "LG엔솔 사이버공격에 공장 멈추자 업계 긴장감도 높아져", "url": "https://www.khan.co.kr/article/202612071714001", "eng": "Industry on edge after LG cyberattack halts production", "body": "LG에너지솔루션의 글로벌 생산 중단으로 산업계 전체에 비상이 걸렸다. AI 발전으로 해킹 위협이 커지면서 제조·공급망 보안이 새 화두로 떠올랐다." }
+                { "headline": "식당·카페 스며든 AI 음원 '익숙한 듯 찝찝해'…'구분할 권리' 찾는 청취자들", "url": "https://www.khan.co.kr/article/202612090600111", "eng": "AI-generated music creeps into cafes, listeners demand transparency", "body": "식당·카페에 AI 음원 사용이 확산하며 '구분할 권리'를 요구하는 청취자들이 늘고 있다. AI 특유의 매끄러운 가창력에 익숙한 듯 찝찝함을 느낀다는 목소리가 나온다." },
+                { "headline": "실리콘밸리 희대의 사기꾼, 다큐로 미국을 홀리다…우리는 또 속고 있는 걸까", "url": "https://www.khan.co.kr/article/202612090600161", "eng": "Silicon Valley's greatest fraudster captivates America via documentary", "body": "실리콘밸리 스타트업 사기 사건을 다룬 다큐멘터리가 미국에서 화제를 모으며, 기술 과신과 검증 부재가 낳은 '사기의 시대'에 대한 성찰을 던지고 있다." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "[사설] 기업 생산까지 멈춘 사이버 공격, '경제 안보' 차원 대응 시급", "url": "https://www.khan.co.kr/article/202612071903001", "eng": "Editorial: cyberattack halting output demands economic-security response", "body": "사설은 스마트공장 등 산업 디지털전환이 가속화하며 사이버 보안이 단순 정보유출을 넘어 생산·공급망 전체를 위협하게 됐다고 짚었다. 사이버 보안을 국가 산업경쟁력 차원의 필수 투자로 다뤄야 한다고 주장했다." },
-                { "headline": "[2026년 12월 08일 날씨] 당분간 가끔 비, 빗길 운전 조심", "url": "https://www.khan.co.kr/article/202612072036025", "eng": "Weather: occasional rain ahead, caution on wet roads", "body": "12월 8일은 당분간 가끔 비가 내리는 날씨가 이어지겠다. 빗길 운전에 유의하고, 기온은 7도 안팎으로 쌀쌀하겠다." }
+                { "headline": "FOMC 앞두고 코스피 2% 급등…그러나 '반등의 질'을 따져야 한다", "url": "https://www.khan.co.kr/", "eng": "Kospi rebounds 2% before FOMC, but quality of rally questioned", "body": "코스피가 5,328.41(+2.00%)로 급반등했다. 다만 외국인·개인이 순매도한 가운데 기관과 자사주가 상승을 이끌어, 실수요 매수보다 주주환원·순환매 성격의 반등이라는 분석이 나온다." },
+                { "headline": "번스타인 메모리 정점론 여파…반도체 투탑 목표가 줄하향", "url": "https://www.khan.co.kr/", "eng": "Memory-peak call drags down Korean chip target prices", "body": "번스타인의 메모리 가격 정점 경고가 반도체주에 그림자를 드리웠다. 삼성전자·SK하이닉스 목표주가가 대폭 하향되며 AI 투자 심리 냉각이 국내 증시에 전이되고 있다." }
               ]
             }
           ]
@@ -136,22 +134,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "사이버 테러, 대기업 공장까지 멈춰세웠다", "url": "https://www.donga.com/news/Economy/article/all/20261208/135159252/2", "eng": "Cyberterror shuts down a major company's plants", "body": "국내 1위 배터리 기업 LG에너지솔루션이 외부 사이버 공격을 받아 국내외 15개 공장 가동을 일제히 중단했다. 해킹이 개인정보 유출을 넘어 제조 핵심 현장까지 덮치며 '셧다운 공포'가 번지고 있다." },
-                { "headline": "與, 의총 앞당겨 오늘 '曺 탄핵안' 보고… 10일 본회의 의결 가능성", "url": "https://www.donga.com/news/Politics/article/all/20261208/135159181/2", "eng": "Ruling party advances impeachment report; vote possible Dec. 10", "body": "민주당이 조희대 대법원장 탄핵소추안 의원총회 보고를 하루 앞당겨 12/8 진행하겠다고 밝혔다. 전국법관대표회의·법원장회의에 이어 각급 법원의 반발이 이어지고 있다." }
+                { "headline": "테슬라, 스페이스X 합병 무산에 10%대 급락…한숨 커진 서학개미", "url": "https://www.donga.com/news/Economy/article/all/20261209/135165513/2", "eng": "Tesla slides 10% as SpaceX merger collapses, Korean retail investors fret", "body": "테슬라와 스페이스X의 합병 무산 소식에 테슬라 주가가 전일 대비 10.36% 급락한 368.12달러로 마감했다. 테슬라를 많이 보유한 국내 서학개미들의 시름도 깊어지고 있다." },
+                { "headline": "FOMC D-1, 25bp 인상 확실시…점도표·CPI가 증시 분수령", "url": "https://www.donga.com/", "eng": "Day before FOMC, 25bp hike near-certain; dot plot and CPI pivotal", "body": "연준의 12월 25bp 인상이 사실상 확정된 가운데, 시장은 인상 이후 경로를 보여줄 점도표와 다음날 발표되는 미 11월 CPI에 주목하고 있다." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "중앙지법 판사들 \"재판 독립 흔들어\"… 일부는 \"공동 입장문 반대\"", "url": "https://www.donga.com/news/Society/article/all/20261208/135159184/2", "eng": "Seoul Central judges decry erosion of judicial independence", "body": "전국 법원장 46명 전원에 이어 서울중앙지법 판사들까지 조희대 대법원장 탄핵 반대 공동 입장을 냈다. 다만 일부 판사는 공동 입장문에 반대 의사를 밝히며 내부 이견도 드러났다." },
-                { "headline": "\"공개키 노출된 비트코인 690만개, 암호 뚫리면 다 털릴수도\"", "url": "https://www.donga.com/news/Economy/article/all/20261208/135159248/2", "eng": "NSA flags 6.9m bitcoins at risk if encryption is cracked", "body": "미 국가안보국(NSA)이 AI 활용 암호 연구를 통제하는 방안을 검토하는 등 AI발 암호 위기가 안보 문제로 확대되고 있다. 양자컴퓨터보다 AI가 먼저 현행 암호의 약점을 찾아내며 위기감이 커졌다." }
+                { "headline": "[지표로 보는 경제] 12월 9일", "url": "https://www.donga.com/news/Economy/article/all/20261208/135164591/2", "eng": "Economy by the numbers: Dec. 9", "body": "12월 9일 주요 경제 지표와 일정을 정리했다. FOMC 금리 결정(한국시간 12/10 새벽), 브로드컴 실적 발표, 국내 선물·옵션 동시만기를 앞두고 시장 변동성이 커질 전망이다." },
+                { "headline": "중년이 된 X세대, 한국은 '갱밍아웃' 중", "url": "https://www.donga.com/news/Economy/article/all/20261208/135163925/2", "eng": "Generation X faces menopause, Korea 'coming out' about it", "body": "여성 갱년기 질환 진료 인원이 2020년 67만920명에서 2024년 73만5356명으로 늘며, X세대를 중심으로 갱년기를 숨기지 않고 드러내는 '갱밍아웃' 현상이 확산하고 있다." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "테슬라·스페이스X 합병 무산… 기업가치 이견에 테슬라 주가 10% 급락", "url": "https://www.donga.com/news/Inter/article/all/20261208/135159510/1", "eng": "Tesla-SpaceX merger collapses, Tesla drops 10% on valuation dispute", "body": "테슬라와 스페이스X가 기업가치 산정 이견으로 합병 협상을 종료했다. 기술업계 최대 M&A 중 하나가 불발되면서 테슬라 주가는 10% 넘게 급락했다." },
-                { "headline": "트럼프 \"민주, 셧다운 강행 땐 아시아·유럽 미군 이동\"", "url": "https://www.donga.com/news/Inter/article/all/20261208/135159497/2", "eng": "Trump threatens to pull troops if Democrats force shutdown", "body": "도널드 트럼프 미국 대통령이 민주당이 예산안 협상에 협조하지 않아 연방정부 셧다운이 발생하면 아시아·우크라이나·나토 주둔 미군을 철수·이동하겠다고 밝혔다." }
+                { "headline": "번스타인 '메모리 가격 정점' 경고…반도체 투탑 목표가 하향", "url": "https://www.donga.com/", "eng": "Bernstein warns of memory price peak, cuts chip price targets", "body": "번스타인이 낸드·D램 가격이 각각 6개월·12개월 내 정점을 찍을 것이라며 삼성전자·SK하이닉스·마이크론 목표가를 일제히 내렸다. 메모리 다운사이클 경계심이 커지고 있다." },
+                { "headline": "LG엔솔, 사이버공격 후 13곳 재가동…'공장 회복력'이 갈랐다", "url": "https://www.donga.com/", "eng": "LG Energy Solution restarting 13 plants after cyberattack", "body": "LG에너지솔루션이 사상 초유의 사이버공격으로 멈췄던 15개 공장 중 13곳을 사흘 만에 재가동했다. 공장별 백업·복구 체계가 피해 규모와 회복 속도를 갈랐다는 평가다." }
               ]
             }
           ]
@@ -163,22 +161,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "테슬라-스페이스X 합병 무산… '머스크 꿈' 깨졌다", "url": "https://www.hankyung.com/article/2026120752061", "eng": "Tesla-SpaceX merger fails, Musk's dream shattered", "body": "테슬라와 스페이스X가 기업가치 합의에 이르지 못하고 합병 논의를 종료했다. 머스크의 사업제국 통합 구상에 차질이 생기며 테슬라 주가가 급락했다." },
-                { "headline": "LG엔솔 하루 매출 1100억 날아가… 계열사도 비상체제", "url": "https://www.hankyung.com/article/2026120749071", "eng": "LG Energy Solution loses 110bn won daily to cyberattack", "body": "LG에너지솔루션이 사이버 공격으로 하루 약 1,100억원의 매출 손실을 입은 것으로 추산된다. LG 그룹은 그룹망을 끊고 계열사 전반에 비상체제를 가동했다." }
+                { "headline": "D램 가격 1년 내 정점…번스타인, 메모리 5社 목표가 줄하향", "url": "https://www.hankyung.com/article/202612086070i", "eng": "Bernstein: DRAM peaks within a year, cuts 5 memory targets", "body": "번스타인이 메모리 가격 사이클 정점 진입 우려를 이유로 삼성전자·SK하이닉스·마이크론 등 글로벌 메모리 기업 목표주가를 대폭 하향했다. 삼성전자 44만→23만원, SK하이닉스 270만→160만원으로 내렸다." },
+                { "headline": "코스피 5,328 2% 반등…기관·자사주가 외국인 매도 방어", "url": "https://www.hankyung.com/", "eng": "Kospi rebounds 2% as institutions, buybacks offset foreign selling", "body": "코스피가 5,328.41(+2.00%)로 반등했다. 외국인이 1조원 넘게 순매도했지만 기관과 기타법인(자사주) 매수세가 지수를 방어하며 상승 마감했다." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "나스닥 23시간 개장 첫날… 엔비디아 낙폭 확 줄었다", "url": "https://www.hankyung.com/article/2026120748961", "eng": "Nvidia's losses narrow on first day of 23-hour trading", "body": "나스닥 23시간 거래 시대가 개막한 첫날, 엔비디아의 낙폭이 전일 대비 크게 줄었다. 24시간에 가까운 거래 체제가 시장 변동성을 어떻게 바꿀지 주목된다." },
-                { "headline": "합병무산에 실망한 테슬라 투자자... 엔비디아 사태까지 겹치며 산타랠리 위협", "url": "https://www.hankyung.com/article/202612085266i", "eng": "Tesla investors disappointed as merger fails, hurting Santa rally", "body": "테슬라·스페이스X 합병 무산에 실망한 투자자들이 매도에 나서고, 엔비디아 사태까지 겹치며 연말 산타랠리 기대가 위협받고 있다." }
+                { "headline": "테슬라-스페이스X 합병 무산…'머스크 제국' 구상 제동", "url": "https://www.hankyung.com/", "eng": "Tesla-SpaceX merger fails, derailing Musk's empire plans", "body": "테슬라와 스페이스X가 기업가치 이견으로 합병 협상을 종료하며 '머스크 제국' 통합 구상이 제동에 걸렸다. 합병 무산 후 테슬라 주가가 급락했다." },
+                { "headline": "주가 누르기 방지법 통과…저PBR 지주사·주주환원 재평가", "url": "https://www.hankyung.com/", "eng": "Anti-price-suppression law passes, low-PBR firms re-rated", "body": "상속·증여세법 개정안이 국회를 통과하며 저PBR 지주사와 주주환원 기업에 대한 재평가 기대가 커졌다. CJ대한통운은 1,000억원 자사주 매입·소각을 발표했다." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "네타냐후 19년 집권 막내린다… 이스라엘, 새 정부 구성", "url": "https://www.hankyung.com/article/2026120749381", "eng": "Netanyahu's 19-year rule ends as Israel forms new government", "body": "이스라엘 야권 지도자가 새 정부 구성을 완료했다고 선언하며 베냐민 네타냐후 총리의 19년 집권에 마침표가 찍히게 됐다." },
-                { "headline": "1년 만에 국민소득 5만弗 넘지만… 체감경기는 '싸늘'", "url": "https://www.hankyung.com/article/2026120749291", "eng": "Per-capita income tops $50,000 but sentiment stays cold", "body": "한국 1인당 국민소득(GNI)이 1년 만에 5만달러를 넘어섰지만, 내수·가계 체감경기는 여전히 냉랭하다. 지표 개선과 체감 경기 간 괴리가 커지고 있다." }
+                { "headline": "美증시 23시간 거래 개시…서학개미 '주간거래' 판 키운다", "url": "https://www.hankyung.com/", "eng": "23-hour US stock trading opens for Korean investors", "body": "나스닥 23시간 거래가 개시되며 국내 낮 시간대에도 미국 주식 직접매매가 가능해졌다. 서학개미 거래 편의는 커졌지만 국내 거래대금 분산 우려도 제기된다." },
+                { "headline": "비트코인 $47,000대 회복…김치프리미엄 연중 최고", "url": "https://www.hankyung.com/", "eng": "Bitcoin recovers above $47,000, kimchi premium at record", "body": "비트코인이 4만7000달러대를 되찾았다. 급락 과정에서 국내 저가 매수세가 몰리며 김치프리미엄이 4.81%로 연중 최고를 기록했다." }
               ]
             }
           ]
@@ -195,22 +193,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History", "url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995", "eng": "", "body": "Tesla and SpaceX called off their merger negotiations, according to filings Monday, ending months of discussion around a deal that would have been the largest merger in history. The Musk-run companies had been working on an all-stock combination." },
-                { "headline": "SpaceX-Tesla Merger Fails to Launch", "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000", "eng": "", "body": "Investors rushed to sell Tesla after it called off merger talks with SpaceX, sending Tesla shares down 10% and SpaceX down 2.9%. Nvidia also fell sharply after its delayed filing as chip stocks kept declining." }
+                { "headline": "Fed's Dot Plot Could Steal the Show as It Prepares December Rate Hike", "url": "https://www.wsj.com/finance", "eng": "", "body": "With a quarter-point rate increase at this week's meeting all but assured, investors are looking past the decision to the Fed's updated dot plot for clues on how much further officials expect to tighten into 2027." },
+                { "headline": "Wall Street Pledged to Mobilize $500 Billion for Nvidia—but Hasn't Put Up a Dime", "url": "https://www.wsj.com/finance/wall-street-pledged-to-mobilize-500-billion-for-nvidiabut-hasnt-put-up-a-dime-1e41f276", "eng": "", "body": "Wall Street firms pledged to mobilize $500 billion to help Nvidia customers finance chip purchases, but no capital has been deployed, underscoring the financing gap behind the AI build-out." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End — Live Updates", "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026", "eng": "", "body": "U.S. stocks dropped as tech continued to drag after Tesla and SpaceX ended merger talks. The Nasdaq dropped and Nvidia slumped at the start of another testing week ahead of the Fed's December meeting." },
-                { "headline": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End", "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca", "eng": "", "body": "U.S. stock indexes were steady as around-the-clock trading arrived, but declined as Tesla shares slid after the SpaceX merger talks ended and chip stocks remained under pressure." }
+                { "headline": "U.S. Stocks Mixed on Nvidia Fallout Fears", "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-on-nvidia-fallout-fears-f9946e8d", "eng": "", "body": "U.S. stocks were mixed as Nvidia shares tumbled 13% this week, wiping $573 billion off the company's market value, while rivals AMD and Broadcom fell 3.4% on the session." },
+                { "headline": "Broadcom Earnings: Nvidia Falls After Delayed Filing, Chip Stocks Keep Declining", "url": "https://www.wsj.com/finance", "eng": "", "body": "Broadcom's earnings land amid a chip-sector slump as Nvidia falls after its delayed filing, keeping pressure on semiconductor shares ahead of the Fed decision." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls", "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645", "eng": "", "body": "Nvidia delayed its quarterly report, citing material weaknesses in internal controls over financial reporting. The disclosure added to concerns surrounding the chipmaker already buffeted by its CEO's Washington grilling." },
-                { "headline": "Regulators and CEO Summits Kick Off With Eye Toward 2027", "url": "https://www.wsj.com/cfo-journal/regulators-and-ceo-summits-kick-off-with-eye-toward-2027-f3288f29", "eng": "", "body": "Regulator and CEO summits kicked off with an eye toward 2027, with stock exchanges now open all night long and Tesla and SpaceX calling off their planned merger." }
+                { "headline": "Tesla, SpaceX Call Off Talks to Execute Largest Merger in History", "url": "https://www.wsj.com/", "eng": "", "body": "Tesla and SpaceX called off their merger negotiations, according to filings, ending months of discussion around a deal that would have been the largest merger in history." },
+                { "headline": "Nvidia's Delayed 10-Q Adds to Chip-Sector Turmoil", "url": "https://www.wsj.com/", "eng": "", "body": "Nvidia's delayed quarterly report, citing material weaknesses in internal controls over financial reporting, added to concerns surrounding the chipmaker already buffeted by governance woes." }
               ]
             }
           ]
@@ -222,22 +220,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "Stocks Fall as Pressure on Nvidia Keeps Mounting: Markets Wrap", "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap", "eng": "", "body": "Stocks fell as pressure on Nvidia kept mounting, with the chipmaker at the heart of the AI boom sinking 6.5% and Tesla tumbling 11% after ending merger talks with SpaceX." },
-                { "headline": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap", "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates", "eng": "", "body": "Stocks slid as a report showing OpenAI falling short of revenue goals added to anxiety over the AI build-out, followed by weak payrolls data pointing to a nervous start to equities." }
+                { "headline": "US Stocks Gain as Nvidia Bounces After Four-Day Rout, Fed in Focus", "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout", "eng": "", "body": "US stocks gained on Tuesday as Nvidia shares moved higher after four days of losses, with all eyes on the Federal Reserve's rate decision on Wednesday and the chipmaker's delayed quarterly filing." },
+                { "headline": "Stocks Stage Cautious Comeback as Nvidia Whipsaws: Markets Wrap", "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap", "eng": "", "body": "A renewed bout of tech volatility left traders unwilling to make big moves before the Federal Reserve decision, with stocks seeing only mild gains as Nvidia whipsawed." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "Economists See Fed Hiking Twice More Over Coming Months: Survey", "url": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey", "eng": "", "body": "Economists expect the Federal Reserve to raise rates at least two more times over the next four months, with a quarter-point hike at the Dec. 8-9 meeting seen by nearly all economists, followed by another in March." },
-                { "headline": "OpenAI Tells Staff to Target Revenue as 'North Star'", "url": "https://www.bloomberg.com/news/articles/2026-12-05/openai-tells-staff-to-target-revenue-as-north-star", "eng": "", "body": "OpenAI is telling employees to treat revenue growth as the company's 'north star' after its revenue run rate stalled near $50 billion, signaling a sharper focus on monetization ahead of a possible IPO." }
+                { "headline": "Economists See Fed Hiking Twice More Over Coming Months: Survey", "url": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey", "eng": "", "body": "Economists expect the Federal Reserve to raise rates at least two more times over the next four months, with a quarter-point hike at the Dec. 8-9 meeting seen by nearly all, followed by another in March." },
+                { "headline": "Stocks Fall as Pressure on Nvidia Keeps Mounting: Markets Wrap", "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap", "eng": "", "body": "Stocks started the week on a downbeat note as concerns about further turmoil around Nvidia heaped fresh pressure on the artificial-intelligence trade, driving the S&P 500 down 1%." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors", "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors", "eng": "", "body": "Nvidia shares slid after concerns about the chipmaker's slow-to-arrive quarterly filing and disappointing growth at OpenAI added to anxiety surrounding the embattled company." },
-                { "headline": "How Around-the-Clock Stock Trading Is Poised to Reshape Markets", "url": "https://www.bloomberg.com/news/articles/2026-12-04/how-23-5-stock-market-trading-could-reshape-financial-markets", "eng": "", "body": "U.S. exchanges are preparing for near-24-hour trading, a shift proponents say broadens access but that Wall Street warns could thin liquidity and heighten volatility during off-hours." }
+                { "headline": "OpenAI Tells Staff to Target Revenue as 'North Star'", "url": "https://www.bloomberg.com/", "eng": "", "body": "OpenAI is telling employees to treat revenue growth as the company's 'north star' after its run rate stalled near $50 billion, signaling a sharper focus on monetization ahead of a possible IPO." },
+                { "headline": "How Around-the-Clock Stock Trading Is Poised to Reshape Markets", "url": "https://www.bloomberg.com/", "eng": "", "body": "U.S. exchanges' move toward near-24-hour trading broadens access, but Wall Street warns it could thin liquidity and heighten volatility during off-hours." }
               ]
             }
           ]
@@ -249,22 +247,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "Tesla and SpaceX Abandon Merger Talks", "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html", "eng": "", "body": "Tesla and SpaceX abandoned their merger talks. Tesla said the two sides were unable to reach agreement on terms, ending a deal that would have consolidated Elon Musk's business empire." },
-                { "headline": "New York Times Acquires Letterboxd for $330 Million", "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html", "eng": "", "body": "The New York Times is acquiring the film-focused social network Letterboxd for $330 million, its biggest acquisition since buying The Athletic for $550 million in 2022." }
+                { "headline": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace", "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html", "eng": "", "body": "After December's vote, rates will hover at a range of 4 to 4.25 percent. The central question is no longer whether the Fed hikes this week but how much further officials expect to push into 2027." },
+                { "headline": "Tesla and SpaceX Abandon Merger Talks", "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html", "eng": "", "body": "Tesla and SpaceX abandoned their merger talks after failing to agree on terms, ending a deal that would have consolidated Elon Musk's business empire into one giant." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "OpenAI's Revenue Growth Stalls, Testing the AI Boom's Math", "url": "https://www.nytimes.com/", "eng": "", "body": "OpenAI ended November with annualized revenue of roughly $50 billion, nearly 20% below its internal fourth-quarter target, reigniting questions about whether the investments powering the AI boom will pay off." },
-                { "headline": "Jensen Huang's Downfall Costs the A.I. Boom a Top Backer", "url": "https://www.nytimes.com/2026/11/12/business/economy/jensen-huang-economy-nvidia-ai.html", "eng": "", "body": "Nvidia controls about 90% of the market for the most advanced A.I. chips. The turmoil at the company, as its CEO faces a Senate grilling over chips diverted to China, threatens a boom that has propped up the broader market." }
+                { "headline": "OpenAI's Revenue Growth Stalls, Testing the AI Boom's Math", "url": "https://www.nytimes.com/", "eng": "", "body": "OpenAI ended November with annualized revenue of roughly $50 billion, nearly 20% below its internal fourth-quarter target, reigniting questions about whether AI investments will pay off." },
+                { "headline": "The Fed Has to Raise Rates. How Fast to Go Has Officials Divided.", "url": "https://www.nytimes.com/2026/11/11/business/fed-interest-rates-inflation.html", "eng": "", "body": "The Federal Reserve's gradual approach to raising rates is being tested by intensifying price pressures, leaving officials divided over the appropriate pace of tightening." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "A.I. and Market Whiplash", "url": "https://www.nytimes.com/2026/11/11/world/tech-stocks-ai-nvidia-china.html", "eng": "", "body": "A.I. is at the forefront of the U.S. economy, and stock markets around the world rise and fall with A.I. shares, particularly Nvidia. The whiplash underscores how concentrated the rally has become." },
-                { "headline": "Following Anthropic's Debut, How A.I. Became a Huge Chunk of the U.S. Economy", "url": "https://www.nytimes.com/", "eng": "", "body": "After Anthropic's market debut, A.I. now represents a huge share of the U.S. economy — and a growing source of risk if the sector's lofty valuations come under pressure." }
+                { "headline": "Nvidia's Delayed Filing Tests Investor Faith in the AI Boom", "url": "https://www.nytimes.com/", "eng": "", "body": "Nvidia dominates the market for advanced A.I. chips, and turmoil at the company over a delayed filing challenges the boom that has propped up the broader market." },
+                { "headline": "A.I. and Market Whiplash", "url": "https://www.nytimes.com/2026/11/11/world/tech-stocks-ai-nvidia-china.html", "eng": "", "body": "A.I. is at the forefront of the U.S. economy, and stock markets around the world rise and fall with A.I. shares, particularly Nvidia — underscoring how concentrated the rally has become." }
               ]
             }
           ]
@@ -276,22 +274,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "Nvidia reveals management failures as it investigates CEO, shipments in Taiwan", "url": "https://www.washingtonpost.com/technology/2026/12/04/nvidia-reveals-internal-management-failures-it-probes-ceo-chip-shipments/", "eng": "", "body": "The chip company is delaying a report to investors as it investigates policy violations and shipments of chips in Taiwan, amid growing scrutiny from Congress over Nvidia's practices." },
-                { "headline": "Reported OpenAI slowdown fuels a fresh selloff", "url": "https://www.washingtonpost.com/business/2026/12/04/openai-slowdown-selloff/", "eng": "", "body": "A report that OpenAI's revenue growth is stalling reignited concerns about the AI build-out, fueling a fresh selloff in tech and semiconductor shares and dragging the broader market lower to end the week." }
+                { "headline": "Trump lashes out at Federal Reserve over interest rate hike expected this week", "url": "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/", "eng": "", "body": "President Trump has stepped up criticism of the Federal Reserve ahead of an expected quarter-point rate increase this week, escalating tensions with Chair Kevin Warsh over monetary policy." },
+                { "headline": "The Fed is expected to raise interest rates Dec. 9. Here's what you can do now.", "url": "https://www.washingtonpost.com/business/2026/12/05/fed-is-expected-raise-interest-rates-dec-9-heres-what-you-can-do-now/", "eng": "", "body": "With the Fed set to lift rates again, households face higher borrowing costs on credit cards, auto loans and mortgages. A few adjustments now can soften the impact." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "Is Nvidia too big to fail? The tech industry isn't waiting to find out.", "url": "https://www.washingtonpost.com/technology/2026/12/05/jensen-huang-return-may-accelerate-race-compete-with-nvidia/", "eng": "", "body": "Concern over Nvidia's sales to China and its CEO's role is accelerating rivals' race to reduce dependence on the chipmaker, as the industry weighs whether it is too big to fail." },
-                { "headline": "Tesla chair says she is heading a committee exploring a merger with SpaceX", "url": "https://www.washingtonpost.com/business/2026/12/03/tesla-is-exploring-possible-merger-with-spacex-automakers-board-chair-says/", "eng": "", "body": "Tesla board chair Robyn Denholm said she is heading a committee exploring a merger with SpaceX, though the combination of the two Musk-run companies was not guaranteed to happen." }
+                { "headline": "Fed minutes: Higher interest rates needed in December as inflation worries mount", "url": "https://www.washingtonpost.com/business/2026/11/18/federal-reserve-inflation-rates/a9391062-e383-11f1-a99e-b3e3805c6b8b_story.html", "eng": "", "body": "Nearly all Federal Reserve officials expect to lift the key interest rate by a quarter point in December, minutes showed, while some floated a half-point increase." },
+                { "headline": "Nvidia reveals management failures as it investigates CEO, shipments in Taiwan", "url": "https://www.washingtonpost.com/", "eng": "", "body": "Nvidia is delaying a report to investors as it investigates policy violations and shipments of chips in Taiwan, amid growing scrutiny from Congress over the company's practices." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "Beyond Nvidia, Democrats set their sights on preventing AI's worst harms", "url": "https://www.washingtonpost.com/business/2026/12/04/ai-nvidia-regulation-congress-cyberattacks-trump/08ec3c08-eff2-11f1-9a60-dca748881cec_story.html", "eng": "", "body": "Nvidia CEO Jensen Huang's grilling in Congress previews what Democrats hope will be a new era of federal AI regulation, focused on national security and consumer protection." },
-                { "headline": "Here's why you should be worried about Nvidia. It's not Jensen Huang.", "url": "https://www.washingtonpost.com/business/2026/12/03/nvidia-scandal-puts-ai-financing-network-spotlight/", "eng": "", "body": "While Nvidia's CEO testifies before Congress, the more direct threat to investors' finances is whether the AI investment math adds up — a question about the financing network behind the boom." }
+                { "headline": "Reported OpenAI slowdown fuels a fresh selloff", "url": "https://www.washingtonpost.com/", "eng": "", "body": "A report that OpenAI's revenue growth is stalling reignited concerns about the AI build-out, fueling a fresh selloff in tech and semiconductor shares." },
+                { "headline": "Beyond Nvidia, Democrats set their sights on preventing AI's worst harms", "url": "https://www.washingtonpost.com/", "eng": "", "body": "Nvidia CEO Jensen Huang's congressional grilling previews what Democrats hope will be a new era of federal AI regulation focused on national security and consumer protection." }
               ]
             }
           ]
@@ -303,22 +301,22 @@
             {
               "label": "1면",
               "articles": [
-                { "headline": "Tesla and SpaceX end talks over blockbuster merger", "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2", "eng": "", "body": "Tesla and SpaceX have ended talks over a blockbuster merger that would have combined Elon Musk's electric-vehicle and space businesses, after failing to agree on terms." },
-                { "headline": "Nvidia shares fall 7% after delay to quarterly report", "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a", "eng": "", "body": "Nvidia shares fell 7% after the chipmaker delayed its quarterly report, adding to a wave of concern over the AI giant's governance and its CEO's ties to a suspected Chinese spy." }
+                { "headline": "Economists expect back-to-back rate rises from Federal Reserve, FT poll shows", "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6", "eng": "", "body": "A Financial Times poll finds economists expect successive Federal Reserve rate rises, though volatility in tech stocks and weak November jobs figures led some investors to rein in bets on further increases." },
+                { "headline": "US borrowing costs rise to highest level in two weeks", "url": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc", "eng": "", "body": "Traders pushed the probability of a Fed rate rise on December 9 to 112 per cent following Tuesday's data, up from 105 per cent on Monday, according to Bloomberg." }
               ]
             },
             {
               "label": "2면",
               "articles": [
-                { "headline": "Chipmakers seek to reduce dependence on Nvidia", "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63", "eng": "", "body": "Chipmakers and major customers are accelerating efforts to reduce their dependence on Nvidia, as questions over the AI giant's governance and export controls reshape supply chains." },
-                { "headline": "OpenAI and Anthropic disclosures triggered US encryption warning", "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39", "eng": "", "body": "Internal cryptographic findings from OpenAI and Anthropic are said to have triggered a U.S. government warning about encryption security, linking AI advances to concerns over cryptographic safety." }
+                { "headline": "MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December", "url": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b", "eng": "", "body": "The Fed is expected to raise rates by a quarter of a point at its December meeting to a 4.00-4.25 per cent range, with the focus on the central bank's projections for 2027." },
+                { "headline": "Tesla and SpaceX end talks over blockbuster merger", "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2", "eng": "", "body": "Tesla and SpaceX have ended talks over a blockbuster merger that would have combined Elon Musk's electric-vehicle and space businesses, after failing to agree on terms." }
               ]
             },
             {
               "label": "3면",
               "articles": [
-                { "headline": "OpenAI and Anthropic accelerate plans to overhaul encryption systems", "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac", "eng": "", "body": "OpenAI and Anthropic are accelerating plans to overhaul their encryption systems, as the AI industry races to address security questions raised by their rapid advances." },
-                { "headline": "Lex: SpaceX-Tesla mega-merger is still more 'when' than 'if'", "url": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177", "eng": "", "body": "The FT's Lex column argues the SpaceX-Tesla mega-merger remains more a question of 'when' than 'if', given the strategic logic of combining Musk's businesses even after talks collapsed." }
+                { "headline": "Chipmakers seek to reduce dependence on Nvidia", "url": "https://www.ft.com/", "eng": "", "body": "Chipmakers and major customers are accelerating efforts to reduce their dependence on Nvidia, as questions over the AI giant's governance and export controls reshape supply chains." },
+                { "headline": "Nvidia shares fall 7% after delay to quarterly report", "url": "https://www.ft.com/", "eng": "", "body": "Nvidia shares fell as the chipmaker delayed its quarterly report, adding to a wave of concern over the AI giant's governance and its leadership." }
               ]
             }
           ]
